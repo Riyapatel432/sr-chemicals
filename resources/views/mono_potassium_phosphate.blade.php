@@ -33,11 +33,11 @@
         <div class="row align-items-center justify-content-between g-4">
             <div class="col-lg-8">
                 <div class="src-hero-tag mb-3">
-                    <i class="bi bi-shield-check"></i> Pure Grade Fertilizer & Buffer • KH2PO4 • CAS 7778-77-0
+                    <i class="bi bi-shield-check"></i> Pure &amp; Technical Grade Fertilizer &amp; Buffer • KH2PO4 • CAS 7778-77-0
                 </div>
                 <h1 class="src-page-title">Mono Potassium Phosphate</h1>
                 <p class="text-white-50 mt-3 mb-0 fs-5" style="max-width: 720px;">
-                    Manufacturer and bulk exporter of high-purity Mono Potassium Phosphate for industrial processing, pharmaceutical buffers, and specialty manufacturing.
+                    Manufacturer and bulk exporter of high-purity Mono Potassium Phosphate Anhydrous (Technical &amp; Pure grades) for industrial processing, pharmaceutical buffers, and specialty manufacturing.
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -63,7 +63,7 @@
                     <h3 class="src-section-title">Mono Potassium Phosphate</h3>
                 </div>
                 <div class="src-product-img-card">
-                    <span class="src-prod-pill">Pure Grade • Panoli GIDC</span>
+                    <span class="src-prod-pill">Technical &amp; Pure Grade • Panoli GIDC</span>
                     <img src="{{ asset('assets/images/product/tetra_sodium_pyro_phoshpate.png') }}" alt="about" loading="lazy">
                 </div>
             </div>
@@ -72,15 +72,18 @@
                 <div class="src-quick-details-card">
                     <h5 class="pricing-title">Product Details:</h5>
                     <ul class="pricing-list">
-                        <li><span> Solubility </span><span>Clear </span></li>
-              <li><span> Other Names </span><span>Potassium Phosphate Monobasic, Potassium
-                Dihydrogen Phosphate.
-              </span></li>
-              <li><span>Formula:</span><span>KH2PO4</span></li>
-              <li><span> Grade </span><span> Technical</span></li>
-              <li><span> Packaging</span><span>  Inorganic Chemicals </span></li>
-              <li><span> Chemical Name</span><span> 50Kg or 25 Kg HDPE Bags.</span></li>
-              <li><span> Make </span><span> S.R.Chemicals </span></li>
+                        <li><span>Chemical Name</span><span>Mono Potassium Phosphate Anhydrous</span></li>
+                        <li><span>Other Names</span><span>Potassium Dihydrogen Phosphate, Potassium phosphate Monobasic, Mono potassium Orthophosphate</span></li>
+                        <li><span>Grade</span><span>Technical &amp; Pure</span></li>
+                        <li><span>Chemical Formula</span><span>KH<sub>2</sub>PO<sub>4</sub></span></li>
+                        <li><span>Molecular Weight</span><span>136 g/ Mol</span></li>
+                        <li><span>CAS No</span><span>7778-77-0</span></li>
+                        <li><span>Appearance</span><span>White Powder</span></li>
+                        <li><span>pH of 2% Sol.</span><span>4.00 - 5.00</span></li>
+                        <li><span>Phosphate (as P<sub>2</sub>O<sub>5</sub>)</span><span>50.00% Min. (Tech) / 51.00% Min. (Pure)</span></li>
+                        <li><span>Assay (on dry basis)</span><span>98.00% Min. (Tech) / 99.00% Min. (Pure)</span></li>
+                        <li><span>Packaging</span><span>25 Kgs HDPE Bags</span></li>
+                        <li><span>Storage Condition</span><span>Cool, dry place; tightly closed packaging; protect from moisture &amp; direct sunlight</span></li>
                     </ul>
                     <a href="{{ route('contact_us') }}" class="btn-quick-inquire">
                         <i class="bi bi-envelope-fill"></i>
@@ -99,34 +102,99 @@
             <ul class="nav nav-tabs src-spec-nav-tabs" id="mono-potassium-phosphateSpecsTabs" role="tablist">
                 <li class="nav-item" role="presentation">
                     <button class="nav-link active" id="tab-mono-potassium-phosphate-spec-0-btn" data-bs-toggle="tab" data-bs-target="#tab-mono-potassium-phosphate-spec-0" type="button" role="tab" aria-controls="tab-mono-potassium-phosphate-spec-0" aria-selected="true">
+                        <i class="bi bi-card-checklist"></i> Technical Grade Specification
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-mono-potassium-phosphate-spec-1-btn" data-bs-toggle="tab" data-bs-target="#tab-mono-potassium-phosphate-spec-1" type="button" role="tab" aria-controls="tab-mono-potassium-phosphate-spec-1" aria-selected="false">
+                        <i class="bi bi-patch-check-fill"></i> Pure Grade Specification
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-mono-potassium-phosphate-spec-2-btn" data-bs-toggle="tab" data-bs-target="#tab-mono-potassium-phosphate-spec-2" type="button" role="tab" aria-controls="tab-mono-potassium-phosphate-spec-2" aria-selected="false">
                         <i class="bi bi-tag-fill"></i> Specification
                     </button>
                 </li>
             </ul>
 
-            <!-- Tab Content Panes (Exact H6 heading order strictly preserved for SEO) -->
+            <!-- Tab Content Panes (Exact H6 heading order preserved for SEO) -->
             <div class="tab-content src-spec-tab-content" id="mono-potassium-phosphateSpecsTabsContent">
                 <div class="tab-pane fade show active src-spec-block-tab" id="tab-mono-potassium-phosphate-spec-0" role="tabpanel" aria-labelledby="tab-mono-potassium-phosphate-spec-0-btn">
+                    <div class="heading-title">Technical Grade Specification</div>
+                    <div class="table-responsive mb-4">
+                        <table>
+                            <tr><td><strong>Product Name</strong></td><td>Mono Potassium Phosphate Anhydrous</td><td><strong>Other Names</strong></td><td>Potassium Dihydrogen Phosphate, Potassium phosphate Monobasic, Mono potassium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Technical</td><td><strong>Chemical Formula</strong></td><td>KH<sub>2</sub>PO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>136 g/ Mol</td><td><strong>Packaging</strong></td><td>25 Kgs HDPE Bags</td></tr>
+                        </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Powder</td></tr>
+                                <tr><td>2.</td><td>pH of 2% Sol.</td><td>4.00 - 5.00</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>50.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Loss on Drying 105°C for 4Hrs.</td><td>0.50 % Max.</td></tr>
+                                <tr><td>5.</td><td>Chloride (as Cl)</td><td>0.06 % Max.</td></tr>
+                                <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.005% Max.</td></tr>
+                                <tr><td>9.</td><td>Assay (on dry basis)</td><td>98.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Mono Potassium Phosphate Anhydrous in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags promptly after use to minimise moisture absorption and caking.
+                    </div>
+                </div>
+                <div class="tab-pane fade src-spec-block-tab" id="tab-mono-potassium-phosphate-spec-1" role="tabpanel" aria-labelledby="tab-mono-potassium-phosphate-spec-1-btn">
+                    <div class="heading-title">Pure Grade Specification</div>
+                    <div class="table-responsive mb-4">
+                        <table>
+                            <tr><td><strong>Product Name</strong></td><td>Mono Potassium Phosphate Anhydrous</td><td><strong>Other Names</strong></td><td>Potassium Dihydrogen Phosphate, Potassium phosphate Monobasic, Mono potassium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Pure</td><td><strong>Chemical Formula</strong></td><td>KH<sub>2</sub>PO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>136 g/ Mol</td><td><strong>Packaging</strong></td><td>25 Kgs HDPE Bags</td></tr>
+                        </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Powder</td></tr>
+                                <tr><td>2.</td><td>pH of 2% Sol.</td><td>4.00 - 5.00</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>51.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Loss on Drying 105°C for 4Hrs.</td><td>0.50 % Max.</td></tr>
+                                <tr><td>5.</td><td>Chloride (as Cl)</td><td>0.01 % Max.</td></tr>
+                                <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Heavy Metals (as Pb)</td><td>0.001% Max.</td></tr>
+                                <tr><td>9.</td><td>Arsenic (as As)</td><td>0.0003% Max.</td></tr>
+                                <tr><td>10.</td><td>Fluoride (as F)</td><td>0.001% Max.</td></tr>
+                                <tr><td>11.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.002% Max.</td></tr>
+                                <tr><td>12.</td><td>Assay (on dry basis)</td><td>99.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Mono Potassium Phosphate Anhydrous in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags promptly after use to minimise moisture absorption and caking.
+                    </div>
+                </div>
+                <div class="tab-pane fade src-spec-block-tab" id="tab-mono-potassium-phosphate-spec-2" role="tabpanel" aria-labelledby="tab-mono-potassium-phosphate-spec-2-btn">
                     <h6 class="heading-title">Specification</h6>
                     <div class="table-responsive">
                         <table>
-                            <tr>
-            <td>Appearance </td>
-            <td>pH of 5% soln.</td>
-            <td>Solubility of 10% In
-              water</td>
-            <td>Loss on drying (at
-              105oC)</td>
-            <td>Assay :</td>                  
-          </tr>
-          <tr>
-            <td>White Fine crystals</td>
-            <td>4.0 – 5.0</td>
-            <td>Clear</td>     
-            <td>0.5%</td>       
-            <td>98.0%min</td>
-           
-          </tr>
+                            <thead>
+                                <tr><th>Grade</th><th>Appearance</th><th>pH of 2% Sol.</th><th>Phosphate (as P<sub>2</sub>O<sub>5</sub>)</th><th>Loss on Drying</th><th>Assay (on dry basis)</th><th>Packaging</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Technical Grade</td><td>White Powder</td><td>4.00 - 5.00</td><td>50.00% Min.</td><td>0.50 % Max.</td><td>98.00 % Min.</td><td>25 Kgs HDPE Bags</td></tr>
+                                <tr><td>Pure Grade</td><td>White Powder</td><td>4.00 - 5.00</td><td>51.00% Min.</td><td>0.50 % Max.</td><td>99.00 % Min.</td><td>25 Kgs HDPE Bags</td></tr>
+                            </tbody>
                         </table>
                     </div>
                 </div>

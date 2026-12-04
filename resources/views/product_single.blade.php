@@ -2,41 +2,75 @@
 
 @section('seo')
 <title>{{ $product->meta_title ?: ($product->name . ' Manufacturer | SR Chems') }}</title>
-<meta name="description" content="{{ $product->meta_description ?: ($product->excerpt ?: ($product->name . ' bulk manufacturer and supplier from S R Chemicals.')) }}">
-<meta name="keywords" content="{{ $product->meta_keywords ?: ($product->name . ', ' . $product->category . ', inorganic chemicals, chemical supplier India') }}">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="{{ $product->og_title ?: ($product->meta_title ?: $product->name) }}">
-<meta property="og:description" content="{{ $product->og_description ?: ($product->meta_description ?: $product->excerpt) }}">
-<meta property="og:url" content="{{ $product->canonical_url ?: url('/' . $product->slug) }}">
-<meta property="og:type" content="product">
-<meta property="og:image" content="{{ $product->featured_image_url }}">
-
-@if(!empty($product->schema_markup))
-{!! $product->schema_markup !!}
-@else
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": {!! json_encode($product->name) !!},
-  "image": {!! json_encode($product->featured_image_url) !!},
-  "description": {!! json_encode($product->meta_description ?: $product->excerpt) !!},
-  "brand": {
-    "@type": "Brand",
-    "name": "S R Chemicals"
-  },
-  "manufacturer": {
-    "@type": "Organization",
-    "name": "S R Chemicals",
-    "url": "https://srchems.com"
-  },
-  "category": {!! json_encode($product->category ?: 'Inorganic Phosphate Chemicals') !!}
-}
-</script>
-@endif
+    <meta name="description" content="{{ $product->meta_description ?: ($product->excerpt ?: ($product->name . ' bulk manufacturer and supplier from S R Chemicals.')) }}">
+    @if(!empty($product->meta_keywords))
+    <meta name="keywords" content="{{ $product->meta_keywords }}">
+    @endif
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="{{ $product->og_title ?: ($product->meta_title ?: $product->name) }}">
+    <meta property="og:description" content="{{ $product->og_description ?: ($product->meta_description ?: $product->excerpt) }}">
+    <meta property="og:url" content="{{ $product->og_url ?: ($product->canonical_url ?: url('/' . $product->slug)) }}">
+    <meta property="og:type" content="website">
+    @php
+        $ogImgUrl = 'https://www.srchems.com/assets/images/logo/logo.1.jpg';
+        if (!empty($product->og_image)) {
+            $ogImgUrl = \Illuminate\Support\Str::startsWith($product->og_image, ['http://', 'https://']) ? $product->og_image : asset($product->og_image);
+        }
+    @endphp
+    <meta property="og:image" content="{{ $ogImgUrl }}">
+    @if(!empty($product->schema_markup))
+        {!! $product->schema_markup !!}
+    @endif
 @endsection
 
 @section('content')
+@php
+    $catSlugMap = [
+        'Sodium Phosphate' => route('sodium_phosphate'),
+        'Potassium Phosphate' => route('potassium_phosphate'),
+        'Ammonium Phosphate' => route('ammonium_phosphate'),
+    ];
+    $catUrl = $catSlugMap[$product->category] ?? route('our_products');
+
+    // Quick details: use DB JSON array if present, else synthesize from core fields
+    $quickDetails = is_array($product->quick_details) ? $product->quick_details : [];
+    if (empty($quickDetails) && !$product->quick_details) {
+        $autoQuick = [];
+        if ($product->chemical_name) $autoQuick[] = ['label' => 'Chemical Name', 'value' => e($product->chemical_name)];
+        if ($product->chemical_formula) $autoQuick[] = ['label' => 'Chemical Formula', 'value' => e($product->chemical_formula)];
+        if ($product->cas_number) $autoQuick[] = ['label' => 'CAS No', 'value' => e($product->cas_number)];
+        if ($product->grade) $autoQuick[] = ['label' => 'Grade', 'value' => e($product->grade)];
+        if ($product->packaging) $autoQuick[] = ['label' => 'Packaging', 'value' => e($product->packaging)];
+        if ($product->applications) $autoQuick[] = ['label' => 'Application', 'value' => e($product->applications)];
+        if (!empty($autoQuick)) {
+            $quickDetails = $autoQuick;
+        }
+    }
+
+    // Spec tabs: use DB JSON array if present, else synthesize from description/specifications/applications
+    $specTabs = is_array($product->spec_tabs) ? $product->spec_tabs : [];
+    if (empty($specTabs)) {
+        $fallbackTabs = [];
+        if (!empty($product->specifications)) {
+            $fallbackTabs[] = [
+                'title' => 'Product Specifications',
+                'icon' => 'bi bi-card-checklist',
+                'html' => $product->specifications,
+            ];
+        }
+        if (!empty($product->description)) {
+            $fallbackTabs[] = [
+                'title' => 'Product Description',
+                'icon' => 'bi bi-truck',
+                'html' => '<table><tr class="color-white"><td><p>' . nl2br(e(strip_tags($product->description))) . '</p></td></tr></table>',
+            ];
+        }
+        $specTabs = $fallbackTabs;
+    }
+
+    $relatedTabs = is_array($product->related_tabs) ? $product->related_tabs : [];
+    $tabSlugId = $product->slug;
+@endphp
 
 <!-- ========================
     Page Hero Section
@@ -52,7 +86,7 @@
             <a href="{{ route('our_products') }}">Our Products</a>
             @if($product->category)
                 <i class="bi bi-chevron-right small text-white-50"></i>
-                <span>{{ $product->category }}</span>
+                <a href="{{ $catUrl }}">{{ $product->category }}</a>
             @endif
             <i class="bi bi-chevron-right small text-white-50"></i>
             <span class="active">{{ $product->name }}</span>
@@ -66,7 +100,7 @@
                 @endif
                 <h1 class="src-page-title">{{ $product->name }}</h1>
                 <p class="text-white-50 mt-3 mb-0 fs-5" style="max-width: 720px;">
-                    {{ $product->excerpt ?: 'Manufacturer and bulk exporter of high-purity inorganic phosphate salts for industrial processing, water treatment, and specialized compounding.' }}
+                    {{ $product->hero_subtitle ?: ($product->excerpt ?: ('Manufacturer and bulk exporter of high-purity ' . $product->name . ' for industrial processing, pharmaceutical buffers, and specialty manufacturing.')) }}
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -78,172 +112,153 @@
         </div>
     </div>
 </section>
+<!-- /.page-hero -->
 
 <!-- ========================
-    Product Overview & Technical Details
+    Product Overview & Quick Details
 =========================== -->
-<section class="src-product-overview py-5">
+<section class="src-product-overview">
     <div class="container-fluid px-lg-5">
         <div class="row g-5">
-            {{-- Left Column: Details & Tables --}}
-            <div class="col-12 col-xl-8">
-                
-                <div class="card p-4 border-0 shadow-sm mb-4">
-                    <h2 class="h4 fw-bold text-dark mb-3">Product Overview</h2>
-                    <div class="text-secondary leading-relaxed mb-4">
-                        @if($product->description)
-                            {!! $product->description !!}
-                        @else
-                            <p>{{ $product->excerpt }}</p>
-                        @endif
-                    </div>
-
-                    {{-- Technical Parameters Quick Grid --}}
-                    <h3 class="h5 fw-bold text-dark mb-3">Technical Specifications</h3>
-                    <div class="table-responsive mb-4">
-                        <table class="table table-bordered align-middle">
-                            <thead class="table-light">
-                                <tr>
-                                    <th style="width: 35%;">Parameter</th>
-                                    <th>Specification / Value</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                @if($product->chemical_name)
-                                    <tr>
-                                        <td class="fw-semibold text-secondary">Chemical Name</td>
-                                        <td class="fw-bold text-dark">{{ $product->chemical_name }}</td>
-                                    </tr>
-                                @endif
-                                @if($product->cas_number)
-                                    <tr>
-                                        <td class="fw-semibold text-secondary">CAS Registry No.</td>
-                                        <td class="font-monospace text-primary fw-bold">{{ $product->cas_number }}</td>
-                                    </tr>
-                                @endif
-                                @if($product->chemical_formula)
-                                    <tr>
-                                        <td class="fw-semibold text-secondary">Chemical Formula</td>
-                                        <td class="fw-bold">{{ $product->chemical_formula }}</td>
-                                    </tr>
-                                @endif
-                                @if($product->grade)
-                                    <tr>
-                                        <td class="fw-semibold text-secondary">Commercial Grade</td>
-                                        <td>{{ $product->grade }}</td>
-                                    </tr>
-                                @endif
-                                @if($product->packaging)
-                                    <tr>
-                                        <td class="fw-semibold text-secondary">Standard Packaging</td>
-                                        <td>{{ $product->packaging }}</td>
-                                    </tr>
-                                @endif
-                            </tbody>
-                        </table>
-                    </div>
-
-                    @if(!empty($product->specifications))
-                        <div class="mb-4">
-                            {!! $product->specifications !!}
-                        </div>
-                    @endif
-
-                    @if(!empty($product->applications))
-                        <h3 class="h5 fw-bold text-dark mb-3">Industrial &amp; Commercial Applications</h3>
-                        <div class="p-3 bg-light rounded border mb-4">
-                            <p class="mb-0 text-secondary">{{ $product->applications }}</p>
-                        </div>
-                    @endif
-
-                    {{-- Bulk Quote CTA Box --}}
-                    <div class="p-4 rounded-3 text-white" style="background: linear-gradient(135deg, #0c1e3d 0%, #142a52 100%);">
-                        <div class="row align-items-center">
-                            <div class="col-md-8 mb-3 mb-md-0">
-                                <h4 class="fw-bold text-white mb-1">Looking for Bulk Procurement or TDS/MSDS?</h4>
-                                <p class="text-white-50 small mb-0">Direct manufacturer supply from GIDC Panoli with certificate of analysis (COA) for every shipment.</p>
-                            </div>
-                            <div class="col-md-4 text-md-end">
-                                <a href="{{ route('contact_us') }}" class="btn btn-warning fw-bold px-4 py-2">
-                                    Request Quote &rarr;
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+            <div class="col-12 col-xl-7">
+                <div class="mb-4">
+                    <span class="src-section-badge mb-2">Compound Profile</span>
+                    <h3 class="src-section-title">{{ $product->section_heading ?: $product->name }}</h3>
                 </div>
-
+                <div class="src-product-img-card">
+                    <span class="src-prod-pill">{{ $product->prod_pill ?: (($product->grade ?: 'Pure Grade') . ' • Panoli GIDC') }}</span>
+                    <img src="{{ $product->featured_image_url }}" alt="{{ $product->image_alt ?: $product->name }}" loading="lazy" onerror="this.onerror=null;this.src='{{ asset('assets/images/logo/logo.1.jpg') }}'">
+                </div>
             </div>
 
-            {{-- Right Column: Sidebar Inquiry & Product Info --}}
-            <div class="col-12 col-xl-4">
-                <div class="card p-4 border-0 shadow-sm mb-4" style="position: sticky; top: 100px; z-index: 20; max-height: calc(100vh - 120px); overflow-y: auto;">
-                    <div class="text-center mb-4">
-                        <img src="{{ $product->featured_image_url }}" alt="{{ $product->image_alt ?: $product->name }}" class="img-fluid rounded border shadow-sm" style="max-height: 220px;" onerror="this.onerror=null;this.src='{{ asset('assets/images/logo/logo.1.jpg') }}'">
-                    </div>
-
-                    <div class="border-top pt-3 mb-4">
-                        <h5 class="fw-bold mb-3">Direct Technical Sales</h5>
-                        <div class="d-flex align-items-center gap-2 mb-2 text-secondary small">
-                            <i class="bi bi-envelope-fill text-primary"></i>
-                            <a href="mailto:info@srchems.com" class="text-decoration-none text-secondary">info@srchems.com</a>
-                        </div>
-                        <div class="d-flex align-items-center gap-2 mb-3 text-secondary small">
-                            <i class="bi bi-telephone-fill text-primary"></i>
-                            <a href="tel:+919913645555" class="text-decoration-none text-secondary">+91 9913645555</a>
-                        </div>
-                        <a href="{{ route('contact_us') }}" class="btn btn-primary w-100 fw-semibold">
-                            Inquire for {{ $product->name }}
-                        </a>
-                    </div>
-
-                    @php
-                        $sameCategoryProducts = \App\Models\Product::where('category', $product->category)
-                            ->where('id', '!=', $product->id)
-                            ->where('is_category', false)
-                            ->where('status', 'published')
-                            ->take(8)
-                            ->get();
-                    @endphp
-
-                    @if($sameCategoryProducts->isNotEmpty())
-                    <div class="border-top pt-3 mb-3">
-                        <h6 class="fw-bold mb-2"><i class="bi bi-grid-fill text-primary me-1"></i> More in {{ $product->category }}</h6>
-                        <ul class="list-unstyled mb-0 small">
-                            @foreach($sameCategoryProducts as $scp)
-                                <li class="mb-2">
-                                    <a href="{{ url('/' . $scp->slug) }}" class="text-decoration-none text-secondary d-flex align-items-center justify-content-between py-1">
-                                        <span>{{ $scp->name }}</span>
-                                        <i class="bi bi-chevron-right text-muted" style="font-size: 10px;"></i>
-                                    </a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    </div>
-                    @endif
-
-                    <div class="border-top pt-3">
-                        <h6 class="fw-bold mb-2">Our Product Series</h6>
-                        <ul class="list-unstyled mb-0 small">
-                            <li class="mb-2"><a href="{{ route('sodium_phosphate') }}" class="text-decoration-none text-secondary d-flex align-items-center justify-content-between"><span>Sodium Phosphates</span> <i class="bi bi-chevron-right text-muted"></i></a></li>
-                            <li class="mb-2"><a href="{{ route('potassium_phosphate') }}" class="text-decoration-none text-secondary d-flex align-items-center justify-content-between"><span>Potassium Phosphates</span> <i class="bi bi-chevron-right text-muted"></i></a></li>
-                            <li class="mb-2"><a href="{{ route('ammonium_phosphate') }}" class="text-decoration-none text-secondary d-flex align-items-center justify-content-between"><span>Ammonium Phosphates</span> <i class="bi bi-chevron-right text-muted"></i></a></li>
-                            @php
-                                $sidebarOtherCats = \App\Models\Product::whereNotNull('category')
-                                    ->whereNotIn('category', ['Sodium Phosphate', 'Potassium Phosphate', 'Ammonium Phosphate'])
-                                    ->where('status', 'published')
-                                    ->distinct('category')
-                                    ->pluck('category');
-                            @endphp
-                            @foreach($sidebarOtherCats as $soc)
-                                <li class="mb-2"><a href="{{ route('our_products') }}" class="text-decoration-none text-secondary d-flex align-items-center justify-content-between"><span>{{ $soc }}</span> <i class="bi bi-chevron-right text-muted"></i></a></li>
-                            @endforeach
-                            <li><a href="{{ route('our_products') }}" class="text-decoration-none text-primary fw-bold d-flex align-items-center justify-content-between"><span>View Complete Catalog</span> <i class="bi bi-arrow-right"></i></a></li>
-                        </ul>
-                    </div>
+            <div class="col-12 col-xl-5">
+                <div class="src-quick-details-card">
+                    <h5 class="pricing-title">Product Details:</h5>
+                    <ul class="pricing-list">
+                        @foreach($quickDetails as $qd)
+                            <li><span>{{ $qd['label'] ?? '' }}</span><span>{!! $qd['value'] ?? '' !!}</span></li>
+                        @endforeach
+                    </ul>
+                    <a href="{{ route('contact_us') }}" class="btn-quick-inquire">
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>Send Inquiry</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
                 </div>
+            </div>
+        </div>
+
+        @if(!empty($specTabs))
+        <!-- ========================
+            Tabbed Technical Specifications & Data Tables
+        =========================== -->
+        <div class="src-tabs-container mt-5">
+            <ul class="nav nav-tabs src-spec-nav-tabs" id="{{ $tabSlugId }}SpecsTabs" role="tablist">
+                @foreach($specTabs as $idx => $tab)
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link {{ $idx === 0 ? 'active' : '' }}"
+                                id="tab-{{ $tabSlugId }}-spec-{{ $idx }}-btn"
+                                data-bs-toggle="tab"
+                                data-bs-target="#tab-{{ $tabSlugId }}-spec-{{ $idx }}"
+                                type="button"
+                                role="tab"
+                                aria-controls="tab-{{ $tabSlugId }}-spec-{{ $idx }}"
+                                aria-selected="{{ $idx === 0 ? 'true' : 'false' }}">
+                            <i class="{{ $tab['icon'] ?? 'bi bi-card-checklist' }}"></i> {{ $tab['title'] }}
+                        </button>
+                    </li>
+                @endforeach
+            </ul>
+
+            <div class="tab-content src-spec-tab-content" id="{{ $tabSlugId }}SpecsTabsContent">
+                @foreach($specTabs as $idx => $tab)
+                    <div class="tab-pane fade {{ $idx === 0 ? 'show active' : '' }} src-spec-block-tab"
+                         id="tab-{{ $tabSlugId }}-spec-{{ $idx }}"
+                         role="tabpanel"
+                         aria-labelledby="tab-{{ $tabSlugId }}-spec-{{ $idx }}-btn">
+                        @php $tabHeadingTag = ($tab['heading_tag'] ?? 'h6') === 'div' ? 'div' : 'h6'; @endphp
+                        <{{ $tabHeadingTag }} class="heading-title">{{ $tab['title'] }}</{{ $tabHeadingTag }}>
+                        <div class="table-responsive">
+                            {!! \App\Models\Product::localizeHtmlAssets($tab['html'] ?? '') !!}
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+        @endif
+    </div>
+</section>
+
+@if(!empty($relatedTabs))
+<!-- ========================
+    Related Chemical Compounds - Modern Interactive Tabbed Showcase
+=========================== -->
+<section class="src-related-products-section">
+    <div class="container-fluid px-lg-5">
+        <div class="text-center mb-5">
+            <span class="src-section-badge mb-2">Related Products</span>
+            <div class="fs-2 fw-bold text-navy-900 mb-2">Complementary Inorganic Formulations</div>
+            <p class="text-muted mx-auto" style="max-width: 650px;">
+                Explore complementary pure-grade and technical phosphate compounds manufactured at our Panoli plant.
+            </p>
+        </div>
+
+        <div class="src-related-tabs-wrapper">
+            <ul class="nav nav-tabs src-rel-nav-tabs" id="{{ $tabSlugId }}RelTabs" role="tablist">
+                @foreach($relatedTabs as $idx => $rel)
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link {{ $idx === 0 ? 'active' : '' }}"
+                                id="tab-{{ $tabSlugId }}-rel-{{ $idx }}-btn"
+                                data-bs-toggle="tab"
+                                data-bs-target="#tab-{{ $tabSlugId }}-rel-{{ $idx }}"
+                                type="button"
+                                role="tab"
+                                aria-controls="tab-{{ $tabSlugId }}-rel-{{ $idx }}"
+                                aria-selected="{{ $idx === 0 ? 'true' : 'false' }}">
+                            <span class="rel-tab-badge">{{ $rel['badge'] ?? 'Pure' }}</span>
+                            <span>{{ $rel['title'] ?? '' }}</span>
+                        </button>
+                    </li>
+                @endforeach
+            </ul>
+
+            <div class="tab-content src-rel-tab-content" id="{{ $tabSlugId }}RelTabsContent">
+                @foreach($relatedTabs as $idx => $rel)
+                    <div class="tab-pane fade {{ $idx === 0 ? 'show active' : '' }} src-rel-showcase-card"
+                         id="tab-{{ $tabSlugId }}-rel-{{ $idx }}"
+                         role="tabpanel"
+                         aria-labelledby="tab-{{ $tabSlugId }}-rel-{{ $idx }}-btn">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                            <h5 class="heading-title mb-0">{{ $rel['title'] ?? '' }}</h5>
+                            <a href="{{ route('contact_us') }}" class="src-btn-cta py-2 px-3 fs-6">
+                                <span>Request Quote</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                        <div class="row g-4 align-items-center">
+                            <div class="col-12 col-lg-4">
+                                <div class="src-rel-img-box">
+                                    @php
+                                        $relImg = $rel['image'] ?? 'assets/images/logo/logo.1.jpg';
+                                        $relImgSrc = \App\Models\Product::resolveMediaUrl($relImg, 'assets/images/logo/logo.1.jpg', 'uploads/products');
+                                    @endphp
+                                    <img src="{{ $relImgSrc }}" alt="{{ $rel['title'] ?? 'about' }}" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-8">
+                                <ul class="src-rel-specs-list">
+                                    @foreach(($rel['specs'] ?? []) as $sp)
+                                        <li><b>{{ $sp['label'] ?? '' }}</b><span>{!! $sp['value'] ?? '' !!}</span></li>
+                                    @endforeach
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
             </div>
         </div>
     </div>
 </section>
+@endif
 
 @endsection

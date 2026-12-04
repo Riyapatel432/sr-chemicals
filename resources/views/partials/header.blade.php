@@ -1,3 +1,6 @@
+@php
+    $menuCatalog = \App\Models\Product::getMenuCatalog();
+@endphp
 <!-- Sticky Header & Navigation -->
 <header class="src-header sticky-top">
     @include('partials.top-bar')
@@ -49,7 +52,7 @@
                         <a href="{{ route('our_products') }}" class="nav-link dropdown-toggle {{ request()->routeIs('our_products') || request()->is('sodium-phosphate*') || request()->is('potassium-phosphate*') || request()->is('ammonium-phosphate*') || request()->is('di-*') || request()->is('mono*') || request()->is('tri*') || request()->is('tetra*') ? 'active' : '' }}" id="productsDropdown" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                             Our Products <i class="bi bi-chevron-down small ms-1"></i>
                         </a>
-                        @include('partials.mega-menu')
+                        @include('partials.mega-menu', ['menuCatalog' => $menuCatalog])
                     </li>
 
                     <li class="nav-item">
@@ -112,63 +115,14 @@
                 <div class="collapse ps-3" id="mobileProductsSub">
                     <div class="py-2">
                         <a href="{{ route('our_products') }}" class="fw-bold text-primary text-decoration-none d-block mb-2">View All Products</a>
-                        
-                        <div class="fw-bold text-secondary small text-uppercase mt-2 mb-1">Sodium Phosphate</div>
-                        <ul class="list-unstyled ps-2 small text-muted">
-                            <li><a href="{{ route('mono_sodium_phosphate_anhydrous_sr') }}" class="text-muted d-block py-1">Mono Sodium Phosphate Anhydrous</a></li>
-                            <li><a href="{{ route('mono_sodium_phosphate_crystal') }}" class="text-muted d-block py-1">Mono Sodium Phosphate Crystal</a></li>
-                            <li><a href="{{ route('di_sodium_phosphate_anhydrous_sr') }}" class="text-muted d-block py-1">Di Sodium Phosphate Anhydrous</a></li>
-                            <li><a href="{{ route('di_sodium_phosphate_crystal') }}" class="text-muted d-block py-1">Di Sodium Phosphate Crystal</a></li>
-                            <li><a href="{{ route('trisodium_phosphate_anhydrous') }}" class="text-muted d-block py-1">Tri Sodium Phosphate Anhydrous</a></li>
-                            <li><a href="{{ route('tri_sodium_phosphate_crystals') }}" class="text-muted d-block py-1">Tri Sodium Phosphate Crystals</a></li>
-                            <li><a href="{{ route('sodium_hexameta_phosphate') }}" class="text-muted d-block py-1">Sodium Hexameta Phosphate</a></li>
-                            <li><a href="{{ route('tetra_sodium_pyro_phosphate') }}" class="text-muted d-block py-1">Tetra Sodium Pyro Phosphate</a></li>
-                            <li><a href="{{ route('sodium_acid_pyrophosphate') }}" class="text-muted d-block py-1">Sodium Acid Pyrophosphate</a></li>
-                            @php
-                                $headerExtraSodium = \App\Models\Product::where('category', 'Sodium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
-                            @endphp
-                            @foreach($headerExtraSodium as $hp)
-                                <li><a href="{{ url('/' . $hp->slug) }}" class="text-primary fw-semibold d-block py-1">{{ $hp->name }}</a></li>
-                            @endforeach
-                        </ul>
 
-                        <div class="fw-bold text-secondary small text-uppercase mt-3 mb-1">Potassium Phosphate</div>
-                        <ul class="list-unstyled ps-2 small text-muted">
-                            <li><a href="{{ route('mono_potassium_phosphate') }}" class="text-muted d-block py-1">Mono Potassium Phosphate</a></li>
-                            <li><a href="{{ route('di_potassium_phosphate') }}" class="text-muted d-block py-1">Di Potassium Phosphate</a></li>
-                            <li><a href="{{ route('tetra_potassium_pyro_phosphate') }}" class="text-muted d-block py-1">Tetra Potassium Pyro Phosphate</a></li>
-                            @php
-                                $headerExtraPotassium = \App\Models\Product::where('category', 'Potassium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
-                            @endphp
-                            @foreach($headerExtraPotassium as $hp)
-                                <li><a href="{{ url('/' . $hp->slug) }}" class="text-primary fw-semibold d-block py-1">{{ $hp->name }}</a></li>
-                            @endforeach
-                        </ul>
-
-                        <div class="fw-bold text-secondary small text-uppercase mt-3 mb-1">Ammonium Phosphate</div>
-                        <ul class="list-unstyled ps-2 small text-muted">
-                            <li><a href="{{ route('monoammonium_phosphate') }}" class="text-muted d-block py-1">Monoammonium Phosphate</a></li>
-                            <li><a href="{{ route('di_ammonium_phosphate') }}" class="text-muted d-block py-1">Di Ammonium Phosphate</a></li>
-                            @php
-                                $headerExtraAmmonium = \App\Models\Product::where('category', 'Ammonium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
-                            @endphp
-                            @foreach($headerExtraAmmonium as $hp)
-                                <li><a href="{{ url('/' . $hp->slug) }}" class="text-primary fw-semibold d-block py-1">{{ $hp->name }}</a></li>
-                            @endforeach
-                        </ul>
-
-                        @php
-                            $headerOtherCategories = \App\Models\Product::whereNotNull('category')
-                                ->whereNotIn('category', ['Sodium Phosphate', 'Potassium Phosphate', 'Ammonium Phosphate'])
-                                ->where('status', 'published')
-                                ->get()
-                                ->groupBy('category');
-                        @endphp
-                        @foreach($headerOtherCategories as $otherCatName => $catProds)
-                            <div class="fw-bold text-secondary small text-uppercase mt-3 mb-1">{{ $otherCatName }}</div>
+                        @foreach($menuCatalog['categories'] as $cat)
+                            <div class="fw-bold text-secondary small text-uppercase mt-3 mb-1">
+                                <a href="{{ $cat['url'] }}" class="text-secondary text-decoration-none">{{ $cat['name'] }}</a>
+                            </div>
                             <ul class="list-unstyled ps-2 small text-muted">
-                                @foreach($catProds as $hp)
-                                    <li><a href="{{ url('/' . $hp->slug) }}" class="text-primary fw-semibold d-block py-1">{{ $hp->name }}</a></li>
+                                @foreach($cat['items'] as $item)
+                                    <li><a href="{{ $item['url'] }}" class="text-muted d-block py-1">{{ $item['label'] }}</a></li>
                                 @endforeach
                             </ul>
                         @endforeach

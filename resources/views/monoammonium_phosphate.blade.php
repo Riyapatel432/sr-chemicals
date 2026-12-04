@@ -63,7 +63,7 @@
                     <h3 class="src-section-title">Mono ammonium Phosphate</h3>
                 </div>
                 <div class="src-product-img-card">
-                    <span class="src-prod-pill">Pure Grade • Panoli GIDC</span>
+                    <span class="src-prod-pill">Technical &amp; Pure Grade • Panoli GIDC</span>
                     <img src="{{ asset('assets/images/product/mono_ammonium_phosphate.png') }}" alt="about" loading="lazy">
                 </div>
             </div>
@@ -72,7 +72,18 @@
                 <div class="src-quick-details-card">
                     <h5 class="pricing-title">Product Details:</h5>
                     <ul class="pricing-list">
-                        {{-- <li><span> Supply Ability :</span><span> 50 Kilograms<br>Per Month</span></li> --}}
+                        <li><span>Other Names</span><span>Ammonium Dihydrogen Phosphate, Ammonium phosphate Monobasic, Mono Ammonium Orthophosphate</span></li>
+                        <li><span>Grade</span><span>Technical &amp; Pure</span></li>
+                        <li><span>Chemical Formula</span><span>NH<sub>4</sub>H<sub>2</sub>PO<sub>4</sub></span></li>
+                        <li><span>Molecular Weight</span><span>115 g/ Mol</span></li>
+                        <li><span>CAS No</span><span>7722-76-1</span></li>
+                        <li><span>Appearance</span><span>White Crystals</span></li>
+                        <li><span>pH (5% w/v Aq. Sol.)</span><span>4.0 - 4.8</span></li>
+                        <li><span>Phosphate (as P<sub>2</sub>O<sub>5</sub>)</span><span>60.00% Min. (Tech) / 61.00% Min. (Pure)</span></li>
+                        <li><span>Total Nitrogen as N</span><span>12.0% Min.</span></li>
+                        <li><span>Assay (Dry Basis)</span><span>98.00% Min. (Tech) / 99.00% Min. (Pure)</span></li>
+                        <li><span>Packaging</span><span>25, 50 Kgs HDPE Bags</span></li>
+                        <li><span>Storage Condition</span><span>Cool, dry place; tightly closed packaging; protect from moisture &amp; direct sunlight</span></li>
                     </ul>
                     <a href="{{ route('contact_us') }}" class="btn-quick-inquire">
                         <i class="bi bi-envelope-fill"></i>
@@ -96,30 +107,113 @@
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="tab-monoammonium-phosphate-spec-1-btn" data-bs-toggle="tab" data-bs-target="#tab-monoammonium-phosphate-spec-1" type="button" role="tab" aria-controls="tab-monoammonium-phosphate-spec-1" aria-selected="false">
-                        <i class="bi bi-card-checklist"></i> Trade Information
+                        <i class="bi bi-patch-check-fill"></i> Pure Grade Specification
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="tab-monoammonium-phosphate-spec-2-btn" data-bs-toggle="tab" data-bs-target="#tab-monoammonium-phosphate-spec-2" type="button" role="tab" aria-controls="tab-monoammonium-phosphate-spec-2" aria-selected="false">
-                        <i class="bi bi-truck"></i> Product Description
+                        <i class="bi bi-card-checklist"></i> Technical Grade Specification
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-monoammonium-phosphate-spec-3-btn" data-bs-toggle="tab" data-bs-target="#tab-monoammonium-phosphate-spec-3" type="button" role="tab" aria-controls="tab-monoammonium-phosphate-spec-3" aria-selected="false">
+                        <i class="bi bi-truck"></i> Trade Information
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-monoammonium-phosphate-spec-4-btn" data-bs-toggle="tab" data-bs-target="#tab-monoammonium-phosphate-spec-4" type="button" role="tab" aria-controls="tab-monoammonium-phosphate-spec-4" aria-selected="false">
+                        <i class="bi bi-file-text"></i> Product Description
                     </button>
                 </li>
             </ul>
 
-            <!-- Tab Content Panes (Exact H6 heading order strictly preserved for SEO) -->
+            <!-- Tab Content Panes -->
             <div class="tab-content src-spec-tab-content" id="monoammonium-phosphateSpecsTabsContent">
                 <div class="tab-pane fade show active src-spec-block-tab" id="tab-monoammonium-phosphate-spec-0" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-0-btn">
                     <h6 class="heading-title">Price And Quantity</h6>
                     <div class="table-responsive">
                         <table>
                             <tr>
-            <td>Minimum Order Quantity</td>
-            <td>100 Kilograms</td>
-          </tr>
+                                <td>Minimum Order Quantity</td>
+                                <td>100 Kilograms</td>
+                            </tr>
+                            <tr>
+                                <td>Available Grades</td>
+                                <td>Pure Grade &amp; Technical Grade</td>
+                            </tr>
+                            <tr>
+                                <td>Packaging</td>
+                                <td>25, 50 Kgs HDPE Bags</td>
+                            </tr>
                         </table>
                     </div>
                 </div>
                 <div class="tab-pane fade src-spec-block-tab" id="tab-monoammonium-phosphate-spec-1" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-1-btn">
+                    <div class="heading-title">Pure Grade Specification</div>
+                    <div class="table-responsive mb-4">
+                        <table>
+                            <tr><td><strong>Product Name</strong></td><td>Mono Ammonium Phosphate</td><td><strong>Other Names</strong></td><td>Ammonium Dihydrogen Phosphate, Ammonium phosphate Monobasic, Mono Ammonium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Pure</td><td><strong>Chemical Formula</strong></td><td>NH<sub>4</sub>H<sub>2</sub>PO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>115 g/ Mol</td><td><strong>Packaging</strong></td><td>25, 50 Kgs HDPE Bags</td></tr>
+                        </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Crystals</td></tr>
+                                <tr><td>2.</td><td>pH of 5% Sol. (w/v aqueous solution)</td><td>4.0 - 4.8</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>61.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Chloride (as Cl)</td><td>0.01 % Max.</td></tr>
+                                <tr><td>5.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>6.</td><td>Total Nitrogen as N</td><td>12.0% Min.</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Heavy Metals (as Pb)</td><td>0.001% Max.</td></tr>
+                                <tr><td>9.</td><td>Arsenic (as As)</td><td>0.0003% Max.</td></tr>
+                                <tr><td>10.</td><td>Fluoride (as F)</td><td>0.001% Max.</td></tr>
+                                <tr><td>11.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.002% Max.</td></tr>
+                                <tr><td>12.</td><td>Assay (on dry basis)</td><td>99.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Mono Ammonium Phosphate in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags after use.
+                    </div>
+                </div>
+                <div class="tab-pane fade src-spec-block-tab" id="tab-monoammonium-phosphate-spec-2" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-2-btn">
+                    <div class="heading-title">Technical Grade Specification</div>
+                    <div class="table-responsive mb-4">
+                        <table>
+                            <tr><td><strong>Product Name</strong></td><td>Mono Ammonium Phosphate</td><td><strong>Other Names</strong></td><td>Ammonium Dihydrogen Phosphate, Ammonium phosphate Monobasic, Mono Ammonium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Technical</td><td><strong>Chemical Formula</strong></td><td>NH<sub>4</sub>H<sub>2</sub>PO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>115 g/ Mol</td><td><strong>Packaging</strong></td><td>25, 50 Kgs HDPE Bags</td></tr>
+                        </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Crystals</td></tr>
+                                <tr><td>2.</td><td>pH of 5% Sol. (w/v aqueous solution)</td><td>4.0 - 4.8</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>60.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Chloride (as Cl)</td><td>0.06 % Max.</td></tr>
+                                <tr><td>5.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>6.</td><td>Total Nitrogen as N</td><td>12.0% Min.</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.005% Max.</td></tr>
+                                <tr><td>9.</td><td>Assay (on dry basis)</td><td>98.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Mono Ammonium Phosphate in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags after use.
+                    </div>
+                </div>
+                <div class="tab-pane fade src-spec-block-tab" id="tab-monoammonium-phosphate-spec-3" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-3-btn">
                     <h6 class="heading-title">Trade Information</h6>
                     <div class="table-responsive">
                         <table>
@@ -139,7 +233,7 @@
             <td>Sample Policy</td>
             <td>Contact us for information regarding<br> our sample policy</td>
             <td>Packaging Details</td>
-            <td>50 kg hdpe bag</td>
+            <td>25, 50 Kgs HDPE Bags</td>
           </tr>
           <tr>
             <td> </td>
@@ -154,7 +248,7 @@
                         </table>
                     </div>
                 </div>
-                <div class="tab-pane fade src-spec-block-tab" id="tab-monoammonium-phosphate-spec-2" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-2-btn">
+                <div class="tab-pane fade src-spec-block-tab" id="tab-monoammonium-phosphate-spec-4" role="tabpanel" aria-labelledby="tab-monoammonium-phosphate-spec-4-btn">
                     <h6 class="heading-title">Product Description</h6>
                     <div class="table-responsive">
                         <table>
@@ -162,6 +256,9 @@
             <td>
             <p> 
               We are widely engaged in manufacturing and supplying an effective Monoammonium Phosphate. Provided range is extensively used and demanded among clients. Due to its great water solubility and less alkalinity, this product is extensively demanded by our dear clients. Offered range is processed by using supreme grade chemical substances in compliance with set industry parameters. Also, we offer this Monoammonium Phosphate in safe packaging options and industry leading price.
+            </p>
+            <p class="mb-0">
+              <strong>Storage Condition:</strong> Store Mono Ammonium Phosphate in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags after use.
             </p>
           </td> 
           </tr>

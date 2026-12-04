@@ -92,7 +92,11 @@ class PostController extends Controller
             'canonical_url' => 'nullable|url|max:255',
             'og_title' => 'nullable|string|max:255',
             'og_description' => 'nullable|string',
+            'og_url' => 'nullable|string|max:255',
             'og_image' => 'nullable|string|max:255',
+            'card_title' => 'nullable|string|max:255',
+            'card_badge' => 'nullable|string|max:100',
+            'breadcrumb_label' => 'nullable|string|max:100',
             'schema_markup' => 'nullable|string',
         ], $this->validationMessages());
 
@@ -141,6 +145,11 @@ class PostController extends Controller
         }
 
         unset($validated['image_file']);
+        $validated['card_title'] = $validated['card_title'] ?? $validated['title'];
+        $validated['card_badge'] = $validated['card_badge'] ?? $validated['category'];
+        $validated['breadcrumb_label'] = $validated['breadcrumb_label'] ?? Str::limit($validated['title'], 45);
+        $validated['is_migrated'] = false;
+        $validated['sort_order'] = 0;
 
         $post = Post::create($validated);
 
@@ -180,7 +189,11 @@ class PostController extends Controller
             'canonical_url' => 'nullable|url|max:255',
             'og_title' => 'nullable|string|max:255',
             'og_description' => 'nullable|string',
+            'og_url' => 'nullable|string|max:255',
             'og_image' => 'nullable|string|max:255',
+            'card_title' => 'nullable|string|max:255',
+            'card_badge' => 'nullable|string|max:100',
+            'breadcrumb_label' => 'nullable|string|max:100',
             'schema_markup' => 'nullable|string',
         ], $this->validationMessages());
 
@@ -199,6 +212,12 @@ class PostController extends Controller
         }
 
         unset($validated['image_file']);
+        if ($validated['title'] !== $post->title && (($validated['card_title'] ?? '') === '' || ($validated['card_title'] ?? '') === $post->card_title)) {
+            $validated['card_title'] = $validated['title'];
+        }
+        if ($validated['category'] !== $post->category && (($validated['card_badge'] ?? '') === '' || ($validated['card_badge'] ?? '') === $post->card_badge)) {
+            $validated['card_badge'] = $validated['category'];
+        }
 
         $post->update($validated);
 

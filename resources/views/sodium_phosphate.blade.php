@@ -1,14 +1,23 @@
 @extends('layouts.app')
 
 @section('seo')
-    <title>Sodium Phosphate Chemicals Bulk Manufacturer | SR Chems</title>
-    <meta name="description" content="Explore our complete line of commercial Sodium Phosphate variations. Engineered for food preservation, water treatment, and industrial manufacturing emulsification.">
+    <title>{{ $product->meta_title ?: 'Sodium Phosphate Chemicals Bulk Manufacturer | SR Chems' }}</title>
+    <meta name="description" content="{{ $product->meta_description ?: 'Explore our complete line of commercial Sodium Phosphate variations. Engineered for food preservation, water treatment, and industrial manufacturing emulsification.' }}">
+    @if(!empty($product->meta_keywords))
+    <meta name="keywords" content="{{ $product->meta_keywords }}">
+    @endif
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Sodium Phosphate Chemicals Bulk Manufacturer | SR Chems">
-    <meta property="og:description" content="Explore our complete line of commercial Sodium Phosphate variations. Engineered for food preservation, water treatment, and industrial manufacturing emulsification.">
-    <meta property="og:url" content="https://www.srchems.com/sodium-phosphate">
+    @if(!empty($product->canonical_url))
+    <link rel="canonical" href="{{ $product->canonical_url }}">
+    @endif
+    <meta property="og:title" content="{{ $product->og_title ?: $product->meta_title ?: 'Sodium Phosphate Chemicals Bulk Manufacturer | SR Chems' }}">
+    <meta property="og:description" content="{{ $product->og_description ?: $product->meta_description ?: 'Explore our complete line of commercial Sodium Phosphate variations. Engineered for food preservation, water treatment, and industrial manufacturing emulsification.' }}">
+    <meta property="og:url" content="{{ $product->og_url ?: 'https://www.srchems.com/sodium-phosphate' }}">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.srchems.com/assets/images/logo/logo.1.jpg">
+    <meta property="og:image" content="{{ $product->og_image ?: 'https://www.srchems.com/assets/images/logo/logo.1.jpg' }}">
+    @if(!empty($product->schema_markup))
+    <script type="application/ld+json">{!! $product->schema_markup !!}</script>
+    @endif
 @endsection
 
 @section('content') 
@@ -26,16 +35,16 @@
             <i class="bi bi-chevron-right small text-white-50"></i>
             <a href="{{ route('our_products') }}">Our Products</a>
             <i class="bi bi-chevron-right small text-white-50"></i>
-            <span class="active">Sodium Phosphate</span>
+            <span class="active">{{ $product->name ?: 'Sodium Phosphate' }}</span>
         </div>
         <div class="row align-items-center justify-content-between g-4">
             <div class="col-lg-8">
                 <div class="src-hero-tag mb-3">
-                    <i class="bi bi-shield-check"></i> High Purity Inorganic Sodium Salts
+                    <i class="bi bi-shield-check"></i> {{ $product->hero_tag ?: 'High Purity Inorganic Sodium Salts' }}
                 </div>
-                <h1 class="src-page-title">Sodium Phosphate</h1>
+                <h1 class="src-page-title">{{ $product->name ?: 'Sodium Phosphate' }}</h1>
                 <p class="text-white-50 mt-3 mb-0 fs-5" style="max-width: 720px;">
-                    Manufacturer and bulk exporter of precision-formulated Sodium Phosphate series in crystalline and powder forms for food preservation, water treatment, and pharmaceuticals.
+                    {{ $product->hero_subtitle ?: 'Manufacturer and bulk exporter of precision-formulated Sodium Phosphate series in crystalline and powder forms for food preservation, water treatment, and pharmaceuticals.' }}
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -57,38 +66,24 @@
         <div class="row align-items-center g-5">
             <div class="col-12 col-xl-7">
                 <span class="src-section-badge mb-2">Primary Chemical Classification</span>
-                <h3 class="src-section-title mb-4"> Sodium Phosphate</h3>
+                <h3 class="src-section-title mb-4">{{ $product->section_heading ?: $product->name ?: 'Sodium Phosphate' }}</h3>
                 <p class="text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                    Sodium Phosphate is a compound that is made from the sodium ion and phosphate ion. It appears to be white in color and is generally available in the form of crystalline powder that does not possess any aroma. Be it mono sodium, di-sodium or trisodium, it has the same appearance in all its forms. Also considered as food additive to be used in the pharmaceutical industry for producing the finest quality medicines. Taking this aspect into consideration; we offer the mentioned compound in different forms to fulfill the diverse requirements.
+                    {!! $product->description !!}
                 </p>
 
                 <!-- Key Applications Card -->
                 <div class="p-4 rounded-4 border bg-light">
                     <div class="d-flex align-items-center gap-2 mb-3">
                         <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                        <h4 class="mb-0 fw-bold fs-5 text-navy-900" style="font-family: var(--src-font-heading);">Uses of Sodium Phosphate</h4>
+                        <h4 class="mb-0 fw-bold fs-5 text-navy-900" style="font-family: var(--src-font-heading);">Uses of {{ $product->name ?: 'Sodium Phosphate' }}</h4>
                     </div>
                     <ul class="row g-3 list-unstyled mb-0">
+                        @foreach(($product->category_uses ?? []) as $useText)
                         <li class="col-12 col-md-6 d-flex align-items-start gap-2">
                             <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Can be used as thickening and leavening agent in the bakery applications</span>
+                            <span class="text-secondary">{{ $useText }}</span>
                         </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Acts as an emulsifier for processing cheese</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Regulates the level of pH for the processed foods</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Finds usage in the making of detergents to soften water</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">When added in medicines, treats constipation</span>
-                        </li>
+                        @endforeach
                     </ul>
                 </div>
             </div>
@@ -96,7 +91,7 @@
             <div class="col-12 col-xl-5">
                 <div class="position-relative">
                     <div class="rounded-4 overflow-hidden shadow-lg border">
-                        <img src="{{ asset('assets/images/banners/1.jpg') }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
+                        <img src="{{ $product->category_banner_image_url }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
                     </div>
                     <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-white rounded-3 shadow-sm border d-flex align-items-center gap-3">
                         <div class="fs-1 text-warning"><i class="bi bi-patch-check-fill"></i></div>
@@ -419,7 +414,18 @@
                 </div>
 
                 @php
-                    $extraSodiumShowcase = \App\Models\Product::where('category', 'Sodium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
+                    $legacySodiumSlugs = [
+                        'di-sodium-phosphate', 'di-sodium-phosphate-crystal', 'mono-sodium-phosphate-crystal',
+                        'di-sodium-phosphate-anhydrous-sr', 'sodium-acid-pyrophosphate', 'di-sodium-phosphate-anhydrous',
+                        'tetra-sodium-pyro-phosphate', 'tri-sodium-phosphate-crystals', 'sodium-hexameta-phosphate',
+                        'mono-sodium-phosphate-anhydrous-sr', 'trisodium-phosphate-anhydrous'
+                    ];
+                    $extraSodiumShowcase = \App\Models\Product::where('category', 'Sodium Phosphate')
+                        ->where('is_category', false)
+                        ->whereNotIn('slug', $legacySodiumSlugs)
+                        ->where('status', 'published')
+                        ->orderBy('sort_order')
+                        ->get();
                 @endphp
                 @foreach($extraSodiumShowcase as $esp)
                 <div class="swiper-slide h-auto">

@@ -63,7 +63,7 @@
                     <h3 class="src-section-title">Di Potassium Phosphate</h3>
                 </div>
                 <div class="src-product-img-card">
-                    <span class="src-prod-pill">Pure Grade • Panoli GIDC</span>
+                    <span class="src-prod-pill">Pure &amp; Technical Grade • Panoli GIDC</span>
                     <img src="{{ asset('assets/images/product/di_potassium_phosphate.png') }}" alt="about" loading="lazy">
                 </div>
             </div>
@@ -72,13 +72,18 @@
                 <div class="src-quick-details-card">
                     <h5 class="pricing-title">Product Details:</h5>
                     <ul class="pricing-list">
-                        <li><span> Solubility</span><span>Clear</span></li>
-              <li><span> Purity </span><span>99%</span></li>
-              <li><span> Storage </span><span>  Keep away from moisture </span></li>
-              <li><span> Other Names </span><span>  Di Potassium Phosphate</span></li>
-              <li><span> Classification:</span><span> Inorganic Chemicals</span></li>
-              <li><span> Chemical Name:</span><span>  Di Potassium Phosphate</span></li>
-              <li><span> CAS No :</span><span>  7758-11-4</span></li>
+                        <li><span>Chemical Name</span><span>Di Potassium Phosphate Anhydrous</span></li>
+                        <li><span>Other Names</span><span>Dipotassium Hydrogen Phosphate, Potassium Phosphate Dibasic, Di Potassium Orthophosphate</span></li>
+                        <li><span>Grade</span><span>Pure &amp; Technical</span></li>
+                        <li><span>Chemical Formula</span><span>K<sub>2</sub>HPO<sub>4</sub></span></li>
+                        <li><span>Molecular Weight</span><span>174 g/ Mol</span></li>
+                        <li><span>CAS No</span><span>7758-11-4</span></li>
+                        <li><span>Appearance</span><span>White Hygroscopic Powder</span></li>
+                        <li><span>pH (1% / 2% Sol.)</span><span>8.5 - 9.5</span></li>
+                        <li><span>Phosphate (as P<sub>2</sub>O<sub>5</sub>)</span><span>40.00% Min.</span></li>
+                        <li><span>Assay (on dry basis)</span><span>99.00% Min. (Pure) / 98.00% Min. (Tech)</span></li>
+                        <li><span>Packaging</span><span>25 Kgs HDPE Bags</span></li>
+                        <li><span>Storage Condition</span><span>Cool, dry place; tightly closed packaging; protect from moisture &amp; direct sunlight</span></li>
                     </ul>
                     <a href="{{ route('contact_us') }}" class="btn-quick-inquire">
                         <i class="bi bi-envelope-fill"></i>
@@ -102,17 +107,17 @@
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="tab-di-potassium-phosphate-spec-1-btn" data-bs-toggle="tab" data-bs-target="#tab-di-potassium-phosphate-spec-1" type="button" role="tab" aria-controls="tab-di-potassium-phosphate-spec-1" aria-selected="false">
-                        <i class="bi bi-card-checklist"></i> Product Specifications
+                        <i class="bi bi-patch-check-fill"></i> Pure Grade Specification
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="tab-di-potassium-phosphate-spec-2-btn" data-bs-toggle="tab" data-bs-target="#tab-di-potassium-phosphate-spec-2" type="button" role="tab" aria-controls="tab-di-potassium-phosphate-spec-2" aria-selected="false">
-                        <i class="bi bi-truck"></i> Product Description
+                        <i class="bi bi-card-checklist"></i> Technical Grade Specification
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="tab-di-potassium-phosphate-spec-3-btn" data-bs-toggle="tab" data-bs-target="#tab-di-potassium-phosphate-spec-3" type="button" role="tab" aria-controls="tab-di-potassium-phosphate-spec-3" aria-selected="false">
-                        <i class="bi bi-file-text-fill"></i> Specifications
+                        <i class="bi bi-file-text"></i> Product Description
                     </button>
                 </li>
             </ul>
@@ -124,44 +129,86 @@
                     <div class="table-responsive">
                         <table>
                             <tr>
-            <td>Minimum Order Quantity</td>
-            <td>10000 Kilograms</td>
-          </tr>
+                                <td>Minimum Order Quantity</td>
+                                <td>10000 Kilograms</td>
+                            </tr>
+                            <tr>
+                                <td>Available Grades</td>
+                                <td>Pure Grade &amp; Technical Grade</td>
+                            </tr>
+                            <tr>
+                                <td>Packaging</td>
+                                <td>25 Kgs HDPE Bags</td>
+                            </tr>
                         </table>
                     </div>
                 </div>
                 <div class="tab-pane fade src-spec-block-tab" id="tab-di-potassium-phosphate-spec-1" role="tabpanel" aria-labelledby="tab-di-potassium-phosphate-spec-1-btn">
-                    <h6 class="heading-title">Product Specifications</h6>
-                    <div class="table-responsive">
+                    <div class="heading-title">Pure Grade Specification</div>
+                    <div class="table-responsive mb-4">
                         <table>
-                            <tr>
-            <td>Other Names</td>
-            <td>Di Potassium Phosphate</td>
-            <td>Purity</td>
-            <td>99%</td>
-          </tr>
-          <tr>
-            <td>Storage </td>
-            <td>Keep away from moisture</td>
-            <td>Solubility</td>
-            <td>Clear</td>
-          </tr>
-          <tr>
-            <td>Grade</td>
-            <td>Food Grade </td>
-            <td>Chemical Name </td>
-            <td>Di Potassium Phosphate</td>
-          </tr>
-          <tr>
-            <td>Classification</td>
-            <td>Inorganic Chemicals </td>
-            <td>CAS No</td>
-            <td>7758-11-4</td>
-          </tr>
+                            <tr><td><strong>Product Name</strong></td><td>Di Potassium Phosphate Anhydrous</td><td><strong>Other Names</strong></td><td>Dipotassium Hydrogen Phosphate, Potassium Phosphate Dibasic, Di Potassium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Pure</td><td><strong>Chemical Formula</strong></td><td>K<sub>2</sub>HPO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>174 g/ Mol</td><td><strong>Packaging</strong></td><td>25 Kgs HDPE Bags</td></tr>
                         </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Hygroscopic Powder</td></tr>
+                                <tr><td>2.</td><td>pH of 1% Sol.</td><td>8.5 - 9.5</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>40.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Loss on Drying 105°C for 4Hrs.</td><td>2.00 % Max.</td></tr>
+                                <tr><td>5.</td><td>Chloride (as Cl)</td><td>0.01 % Max.</td></tr>
+                                <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Heavy Metals (as Pb)</td><td>0.001% Max.</td></tr>
+                                <tr><td>9.</td><td>Arsenic (as As)</td><td>0.0003% Max.</td></tr>
+                                <tr><td>10.</td><td>Fluoride (as F)</td><td>0.001% Max.</td></tr>
+                                <tr><td>11.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.002% Max.</td></tr>
+                                <tr><td>12.</td><td>Assay (on dry basis)</td><td>99.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Di Potassium Phosphate Anhydrous in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags promptly after use to minimise moisture absorption and caking.
                     </div>
                 </div>
                 <div class="tab-pane fade src-spec-block-tab" id="tab-di-potassium-phosphate-spec-2" role="tabpanel" aria-labelledby="tab-di-potassium-phosphate-spec-2-btn">
+                    <div class="heading-title">Technical Grade Specification</div>
+                    <div class="table-responsive mb-4">
+                        <table>
+                            <tr><td><strong>Product Name</strong></td><td>Di Potassium Phosphate Anhydrous</td><td><strong>Other Names</strong></td><td>Dipotassium Hydrogen Phosphate, Potassium Phosphate Dibasic, Di Potassium Orthophosphate</td></tr>
+                            <tr><td><strong>Grade</strong></td><td>Technical</td><td><strong>Chemical Formula</strong></td><td>K<sub>2</sub>HPO<sub>4</sub></td></tr>
+                            <tr><td><strong>Molecular Weight</strong></td><td>174 g/ Mol</td><td><strong>Packaging</strong></td><td>25 Kgs HDPE Bags</td></tr>
+                        </table>
+                    </div>
+                    <div class="table-responsive mb-3">
+                        <table>
+                            <thead>
+                                <tr><th>Sr. No.</th><th>Parameters</th><th>Specifications</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1.</td><td>Appearance</td><td>White Hygroscopic Powder</td></tr>
+                                <tr><td>2.</td><td>pH of 2% Sol.</td><td>8.5 - 9.5</td></tr>
+                                <tr><td>3.</td><td>Phosphate (as P<sub>2</sub>O<sub>5</sub>) on dry basis</td><td>40.00% Min.</td></tr>
+                                <tr><td>4.</td><td>Loss on Drying 105°C for 4Hrs.</td><td>2.00 % Max.</td></tr>
+                                <tr><td>5.</td><td>Chloride (as Cl)</td><td>0.06 % Max.</td></tr>
+                                <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+                                <tr><td>7.</td><td>Iron as Fe</td><td>0.001% Max.</td></tr>
+                                <tr><td>8.</td><td>Sulphate as (SO<sub>4</sub>)</td><td>0.005% Max.</td></tr>
+                                <tr><td>9.</td><td>Assay (on dry basis)</td><td>98.00 % Min.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 bg-light border rounded-3 small text-secondary">
+                        <strong>Storage Condition:</strong> Store Di Potassium Phosphate Anhydrous in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags promptly after use to minimise moisture absorption and caking.
+                    </div>
+                </div>
+                <div class="tab-pane fade src-spec-block-tab" id="tab-di-potassium-phosphate-spec-3" role="tabpanel" aria-labelledby="tab-di-potassium-phosphate-spec-3-btn">
                     <h6 class="heading-title">Product Description</h6>
                     <div class="table-responsive">
                         <table>
@@ -170,34 +217,10 @@
             <p> 
               Di-Potassium Phosphate is produced when Phosphoric acid reacts with a couple of equivalents until the desired pH value of achieved. The mentioned chemical compound is available in white fine powder. As the name suggests, this compound is pure in its form and is ideal to be used for industrial purpose. Di Potassium Phosphate-Pure Grade is highly economical and can be easily bought by customers of all budgets without thinking twice. A thorough research is conducted before carrying out the chemical reaction to obtain this chemical compound.
             </p>
+            <p class="mb-0">
+              <strong>Storage Condition:</strong> Store Di Potassium Phosphate Anhydrous in its original, tightly closed packaging in a cool, dry place. Protect from moisture and direct sunlight. Reseal opened bags promptly after use to minimise moisture absorption and caking.
+            </p>
           </td> 
-          </tr>
-                        </table>
-                    </div>
-                </div>
-                <div class="tab-pane fade src-spec-block-tab" id="tab-di-potassium-phosphate-spec-3" role="tabpanel" aria-labelledby="tab-di-potassium-phosphate-spec-3-btn">
-                    <h6 class="heading-title">Specifications</h6>
-                    <div class="table-responsive">
-                        <table>
-                            <tr>
-            <td>Physical Appearance</td>
-            <td>Assay</td>
-            <td>Loss on Drying</td>
-            <td>pH of 2% solution</td>
-            <td>Insoluble matter in water</td>
-            <td>Solubility of 10% w/v soln.</td>
-            <td>Sulphate</td>
-            <td>Chloride</td>
-          </tr>    
-          <tr>
-            <td>White Fine Powder</td>
-            <td>99.00 %</td>
-            <td>1.01%</td>
-            <td>9.3</td>
-            <td>0.0014%</td>
-            <td>Clear</td>
-            <td>0.001%</td>
-            <td>0.01%</td>
           </tr>
                         </table>
                     </div>

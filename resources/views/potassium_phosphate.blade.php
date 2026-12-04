@@ -1,14 +1,23 @@
 @extends('layouts.app')
 
 @section('seo')
-    <title>Potassium Phosphate Manufacturer & Supplier | SR Chems</title>
-    <meta name="description" content="Top-tier Potassium Phosphate compounds for food, pharmaceutical, and industrial use. Secure consistent quality and stable supply lines with SR Chems.">
+    <title>{{ $product->meta_title ?: 'Potassium Phosphate Manufacturer & Supplier | SR Chems' }}</title>
+    <meta name="description" content="{{ $product->meta_description ?: 'Top-tier Potassium Phosphate compounds for food, pharmaceutical, and industrial use. Secure consistent quality and stable supply lines with SR Chems.' }}">
+    @if(!empty($product->meta_keywords))
+    <meta name="keywords" content="{{ $product->meta_keywords }}">
+    @endif
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Potassium Phosphate Manufacturer & Supplier | SR Chems">
-    <meta property="og:description" content="Top-tier Potassium Phosphate compounds for food, pharmaceutical, and industrial use. Secure consistent quality and stable supply lines with SR Chems.">
-    <meta property="og:url" content="https://www.srchems.com/potassium-phosphate">
+    @if(!empty($product->canonical_url))
+    <link rel="canonical" href="{{ $product->canonical_url }}">
+    @endif
+    <meta property="og:title" content="{{ $product->og_title ?: $product->meta_title ?: 'Potassium Phosphate Manufacturer & Supplier | SR Chems' }}">
+    <meta property="og:description" content="{{ $product->og_description ?: $product->meta_description ?: 'Top-tier Potassium Phosphate compounds for food, pharmaceutical, and industrial use. Secure consistent quality and stable supply lines with SR Chems.' }}">
+    <meta property="og:url" content="{{ $product->og_url ?: 'https://www.srchems.com/potassium-phosphate' }}">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.srchems.com/assets/images/logo/logo.1.jpg">
+    <meta property="og:image" content="{{ $product->og_image ?: 'https://www.srchems.com/assets/images/logo/logo.1.jpg' }}">
+    @if(!empty($product->schema_markup))
+    <script type="application/ld+json">{!! $product->schema_markup !!}</script>
+    @endif
 @endsection
 
 @section('content') 
@@ -26,16 +35,16 @@
             <i class="bi bi-chevron-right small text-white-50"></i>
             <a href="{{ route('our_products') }}">Our Products</a>
             <i class="bi bi-chevron-right small text-white-50"></i>
-            <span class="active">Potassium Phosphate</span>
+            <span class="active">{{ $product->name ?: 'Potassium Phosphate' }}</span>
         </div>
         <div class="row align-items-center justify-content-between g-4">
             <div class="col-lg-8">
                 <div class="src-hero-tag mb-3">
-                    <i class="bi bi-shield-check"></i> Pure Grade Potassium Phosphate Series
+                    <i class="bi bi-shield-check"></i> {{ $product->hero_tag ?: 'Pure Grade Potassium Phosphate Series' }}
                 </div>
-                <h1 class="src-page-title">Potassium Phosphate</h1>
+                <h1 class="src-page-title">{{ $product->name ?: 'Potassium Phosphate' }}</h1>
                 <p class="text-white-50 mt-3 mb-0 fs-5" style="max-width: 720px;">
-                    Manufacturer and bulk exporter of Dipotassium Phosphate (DKP), Monopotassium Phosphate (MKP), and TKPP for pharmaceutical buffers, food processing, and high-efficiency fertilizers.
+                    {{ $product->hero_subtitle ?: 'Manufacturer and bulk exporter of Dipotassium Phosphate (DKP), Monopotassium Phosphate (MKP), and TKPP for pharmaceutical buffers, food processing, and high-efficiency fertilizers.' }}
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -57,34 +66,24 @@
         <div class="row align-items-center g-5">
             <div class="col-12 col-xl-7">
                 <span class="src-section-badge mb-2">Essential Inorganic Salts</span>
-                <h3 class="src-section-title mb-4">Potassium Phosphate</h3>
+                <h3 class="src-section-title mb-4">{{ $product->section_heading ?: $product->name ?: 'Potassium Phosphate' }}</h3>
                 <p class="text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                    Potassium Phosphate is a perfect blend of phosphorous and potassium that finds usage in the healthcare industry to be used for making urine more acidic so that kidney stones can be prevented. Apart from this, there are several other applications of the mentioned compound and this is being the reason; we offer a selection of Potassium Phosphate to fulfill the varied demands of various industries such as chemical, pharmaceutical and many more. The offered range that includes variety of forms of the mentioned compound acts as a reagent possessing high buffering capacity.
+                    {!! $product->description !!}
                 </p>
 
                 <!-- Key Applications Card -->
                 <div class="p-4 rounded-4 border bg-light">
                     <div class="d-flex align-items-center gap-2 mb-3">
                         <i class="bi bi-check-circle-fill text-success fs-5"></i>
-                        <h4 class="mb-0 fw-bold fs-5 text-navy-900" style="font-family: var(--src-font-heading);">Uses of Potassium Phosphate</h4>
+                        <h4 class="mb-0 fw-bold fs-5 text-navy-900" style="font-family: var(--src-font-heading);">Uses of {{ $product->name ?: 'Potassium Phosphate' }}</h4>
                     </div>
                     <ul class="row g-3 list-unstyled mb-0">
+                        @foreach(($product->category_uses ?? []) as $useText)
                         <li class="col-12 col-md-6 d-flex align-items-start gap-2">
                             <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Acts as a buffering agent for regulating the level of pH</span>
+                            <span class="text-secondary">{{ $useText }}</span>
                         </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Serves as chelating agent and acidity regulator for preventing desiccation</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Finds usage as an acid stabilizer in powders for preventing formation of lumps</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Can also be implemented as softener in the boiling water</span>
-                        </li>
+                        @endforeach
                     </ul>
                 </div>
             </div>
@@ -92,7 +91,7 @@
             <div class="col-12 col-xl-5">
                 <div class="position-relative">
                     <div class="rounded-4 overflow-hidden shadow-lg border">
-                        <img src="{{ asset('assets/images/banners/2.jpg') }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
+                        <img src="{{ $product->category_banner_image_url }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
                     </div>
                     <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-white rounded-3 shadow-sm border d-flex align-items-center gap-3">
                         <div class="fs-1 text-primary"><i class="bi bi-patch-check-fill"></i></div>
@@ -212,7 +211,15 @@
                 </div>
 
                 @php
-                    $extraPotassiumShowcase = \App\Models\Product::where('category', 'Potassium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
+                    $legacyPotassiumSlugs = [
+                        'tetra-potassium-pyro-phosphate', 'di-potassium-phosphate', 'mono-potassium-phosphate'
+                    ];
+                    $extraPotassiumShowcase = \App\Models\Product::where('category', 'Potassium Phosphate')
+                        ->where('is_category', false)
+                        ->whereNotIn('slug', $legacyPotassiumSlugs)
+                        ->where('status', 'published')
+                        ->orderBy('sort_order')
+                        ->get();
                 @endphp
                 @foreach($extraPotassiumShowcase as $epp)
                 <div class="swiper-slide h-auto">

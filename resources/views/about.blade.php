@@ -393,7 +393,7 @@
                     <div class="src-facility-card">
                         <div class="src-facility-img-wrap">
                             <span class="src-facility-badge">Panoli GIDC</span>
-                            <img src="{{ asset('assets/images/banners/2.jpg') }}" alt="Chemical Synthesis Reactor Facility" loading="lazy">
+                            <img src="{{ asset('assets/images/banners/1.jpg') }}" alt="Chemical Synthesis Reactor Facility" loading="lazy">
                         </div>
                         <div class="src-facility-body">
                             <div class="src-facility-title">Synthesis &amp; Reaction Vessels</div>

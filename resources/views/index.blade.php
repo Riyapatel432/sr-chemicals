@@ -390,9 +390,6 @@
     </div>
 </section>
 
-<!-- 9. Our Clientele Section -->
-@include('partials.client-strip')
-
 <!-- 10. Our Mission Block -->
 <section class="src-mission-section">
     <div class="container-fluid px-lg-5">

@@ -519,148 +519,31 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td>
-                                <strong>Sodium Hexametaphosphate (SHMP)</strong>
-                                <div class="small text-muted">Water treatment &amp; detergent builder</div>
-                            </td>
-                            <td><code>(NaPO3)6</code></td>
-                            <td>68915-31-1</td>
-                            <td><span class="badge bg-primary-subtle text-primary border border-primary-subtle">Technical / Food</span></td>
-                            <td>White Powder / Glassy Plates</td>
-                            <td>25kg / 50kg HDPE Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('sodium_hexameta_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Trisodium Phosphate (TSP) - Anhydrous</strong>
-                                <div class="small text-muted">Heavy-duty cleaning &amp; degreasing</div>
-                            </td>
-                            <td><code>Na3PO4</code></td>
-                            <td>7601-54-9</td>
-                            <td><span class="badge bg-success-subtle text-success border border-success-subtle">Pure 98% Min</span></td>
-                            <td>Fine White Powder</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('trisodium_phosphate_anhydrous') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Disodium Phosphate (DSP) - Anhydrous</strong>
-                                <div class="small text-muted">Industrial buffering &amp; water conditioning</div>
-                            </td>
-                            <td><code>Na2HPO4</code></td>
-                            <td>7558-79-4</td>
-                            <td><span class="badge bg-success-subtle text-success border border-success-subtle">Pure 98.5% Min</span></td>
-                            <td>Anhydrous Powder</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('di_sodium_phosphate_anhydrous_sr') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Monosodium Phosphate (MSP) - Anhydrous</strong>
-                                <div class="small text-muted">Metal treatment &amp; pH regulation</div>
-                            </td>
-                            <td><code>NaH2PO4</code></td>
-                            <td>7558-80-7</td>
-                            <td><span class="badge bg-info-subtle text-info border border-info-subtle">Technical / Pure</span></td>
-                            <td>Crystalline Powder</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('mono_sodium_phosphate_anhydrous_sr') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Tetrasodium Pyrophosphate (TSPP)</strong>
-                                <div class="small text-muted">Dispersion agent &amp; food preservation</div>
-                            </td>
-                            <td><code>Na4P2O7</code></td>
-                            <td>7722-88-5</td>
-                            <td><span class="badge bg-primary-subtle text-primary border border-primary-subtle">Technical</span></td>
-                            <td>White Granular Powder</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('tetra_sodium_pyro_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Dipotassium Phosphate (DKP)</strong>
-                                <div class="small text-muted">Nutrient fermentation &amp; specialty buffer</div>
-                            </td>
-                            <td><code>K2HPO4</code></td>
-                            <td>7758-11-4</td>
-                            <td><span class="badge bg-success-subtle text-success border border-success-subtle">Pure 98% Min</span></td>
-                            <td>Deliquescent Powder</td>
-                            <td>25kg Poly-lined Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('di_potassium_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Monopotassium Phosphate (MKP)</strong>
-                                <div class="small text-muted">Horticultural &amp; industrial grade</div>
-                            </td>
-                            <td><code>KH2PO4</code></td>
-                            <td>7778-77-0</td>
-                            <td><span class="badge bg-success-subtle text-success border border-success-subtle">0-52-34 Grade</span></td>
-                            <td>Crystalline Powder</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('mono_potassium_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Monoammonium Phosphate (MAP)</strong>
-                                <div class="small text-muted">Dry chemical fire extinguishers &amp; fertilizer</div>
-                            </td>
-                            <td><code>(NH4)H2PO4</code></td>
-                            <td>7722-76-1</td>
-                            <td><span class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle">Technical / ABC Grade</span></td>
-                            <td>Fine Granular</td>
-                            <td>25kg / 50kg / 1000kg</td>
-                            <td class="text-end">
-                                <a href="{{ route('monoammonium_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <strong>Diammonium Phosphate (DAP)</strong>
-                                <div class="small text-muted">Industrial flame retardant &amp; yeast nutrient</div>
-                            </td>
-                            <td><code>(NH4)2HPO4</code></td>
-                            <td>7783-28-0</td>
-                            <td><span class="badge bg-primary-subtle text-primary border border-primary-subtle">Pure / Tech</span></td>
-                            <td>White Crystals</td>
-                            <td>25kg / 50kg Bags</td>
-                            <td class="text-end">
-                                <a href="{{ route('di_ammonium_phosphate') }}" class="btn btn-sm btn-outline-primary">Details</a>
-                            </td>
-                        </tr>
                         @php
-                            $extraMatrixProducts = \App\Models\Product::where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
+                            $matrixProducts = \App\Models\Product::where('is_category', false)
+                                ->where('status', 'published')
+                                ->orderBy('sort_order')
+                                ->orderBy('name')
+                                ->get();
                         @endphp
-                        @foreach($extraMatrixProducts as $emp)
+                        @foreach($matrixProducts as $mp)
+                        @php
+                            $qd = collect($mp->quick_details ?? []);
+                            $formRow = $qd->first(fn($item) => isset($item['label']) && stripos($item['label'], 'Form') !== false);
+                            $formText = $formRow['value'] ?? 'Crystalline / Powder';
+                        @endphp
                         <tr>
                             <td>
-                                <strong>{{ $emp->name }}</strong>
-                                <div class="small text-muted">{{ $emp->category }} &bull; {{ Str::limit($emp->excerpt ?: 'Custom Formulation', 60) }}</div>
+                                <strong>{{ $mp->name }}</strong>
+                                <div class="small text-muted">{{ $mp->category }} &bull; {{ Str::limit($mp->excerpt ?: 'Industrial & Pharma Grade', 65) }}</div>
                             </td>
-                            <td><code>{{ $emp->chemical_formula ?: '—' }}</code></td>
-                            <td>{{ $emp->cas_number ?: '—' }}</td>
-                            <td><span class="badge bg-success-subtle text-success border border-success-subtle">{{ $emp->grade ?: 'Standard Grade' }}</span></td>
-                            <td>Pure Form</td>
-                            <td>{{ $emp->packaging ?: 'Standard Bags' }}</td>
+                            <td><code>{{ $mp->chemical_formula ?: '—' }}</code></td>
+                            <td>{{ $mp->cas_number ?: '—' }}</td>
+                            <td><span class="badge bg-primary-subtle text-primary border border-primary-subtle">{{ $mp->grade ?: 'Technical / Pure' }}</span></td>
+                            <td>{{ $formText }}</td>
+                            <td>{{ $mp->packaging ?: '25kg / 50kg HDPE Bags' }}</td>
                             <td class="text-end">
-                                <a href="{{ url('/' . $emp->slug) }}" class="btn btn-sm btn-outline-primary">Details</a>
+                                <a href="{{ url('/' . $mp->slug) }}" class="btn btn-sm btn-outline-primary">Details</a>
                             </td>
                         </tr>
                         @endforeach

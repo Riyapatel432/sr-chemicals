@@ -59,6 +59,8 @@
 
     @include('partials.footer')
 
+    @include('partials.opening-popup')
+
     @stack('scripts')
 </body>
 </html>

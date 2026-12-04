@@ -1,14 +1,23 @@
 @extends('layouts.app')
 
 @section('seo')
-    <title>Ammonium Phosphate Manufacturer & Bulk Supplier | SR Chems</title>
-    <meta name="description" content="High-quality Ammonium Phosphate for industrial, agricultural, and fire-retardant applications. Contact SR Chems for custom packaging options and volume pricing.">
+    <title>{{ $product->meta_title ?: 'Ammonium Phosphate Manufacturer & Bulk Supplier | SR Chems' }}</title>
+    <meta name="description" content="{{ $product->meta_description ?: 'High-quality Ammonium Phosphate for industrial, agricultural, and fire-retardant applications. Contact SR Chems for custom packaging options and volume pricing.' }}">
+    @if(!empty($product->meta_keywords))
+    <meta name="keywords" content="{{ $product->meta_keywords }}">
+    @endif
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Ammonium Phosphate Manufacturer & Bulk Supplier | SR Chems">
-    <meta property="og:description" content="High-quality Ammonium Phosphate for industrial, agricultural, and fire-retardant applications. Contact SR Chems for custom packaging options and volume pricing.">
-    <meta property="og:url" content="https://www.srchems.com/ammonium-phosphate">
+    @if(!empty($product->canonical_url))
+    <link rel="canonical" href="{{ $product->canonical_url }}">
+    @endif
+    <meta property="og:title" content="{{ $product->og_title ?: $product->meta_title ?: 'Ammonium Phosphate Manufacturer & Bulk Supplier | SR Chems' }}">
+    <meta property="og:description" content="{{ $product->og_description ?: $product->meta_description ?: 'High-quality Ammonium Phosphate for industrial, agricultural, and fire-retardant applications. Contact SR Chems for custom packaging options and volume pricing.' }}">
+    <meta property="og:url" content="{{ $product->og_url ?: 'https://www.srchems.com/ammonium-phosphate' }}">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.srchems.com/assets/images/logo/logo.1.jpg">
+    <meta property="og:image" content="{{ $product->og_image ?: 'https://www.srchems.com/assets/images/logo/logo.1.jpg' }}">
+    @if(!empty($product->schema_markup))
+    <script type="application/ld+json">{!! $product->schema_markup !!}</script>
+    @endif
 @endsection
 
 @section('content') 
@@ -26,16 +35,16 @@
             <i class="bi bi-chevron-right small text-white-50"></i>
             <a href="{{ route('our_products') }}">Our Products</a>
             <i class="bi bi-chevron-right small text-white-50"></i>
-            <span class="active">Ammonium Phosphate</span>
+            <span class="active">{{ $product->name ?: 'Ammonium Phosphate' }}</span>
         </div>
         <div class="row align-items-center justify-content-between g-4">
             <div class="col-lg-8">
                 <div class="src-hero-tag mb-3">
-                    <i class="bi bi-shield-check"></i> High Purity Ammonium Phosphate Series
+                    <i class="bi bi-shield-check"></i> {{ $product->hero_tag ?: 'High Purity Ammonium Phosphate Series' }}
                 </div>
-                <h1 class="src-page-title">Ammonium Phosphate</h1>
+                <h1 class="src-page-title">{{ $product->name ?: 'Ammonium Phosphate' }}</h1>
                 <p class="text-white-50 mt-3 mb-0 fs-5" style="max-width: 720px;">
-                    Manufacturer and bulk exporter of Monoammonium Phosphate (MAP) and Diammonium Phosphate (DAP) for fire extinguishing formulations, agricultural fertilizers, and yeast nutrients.
+                    {{ $product->hero_subtitle ?: 'Manufacturer and bulk exporter of Monoammonium Phosphate (MAP) and Diammonium Phosphate (DAP) for fire extinguishing formulations, agricultural fertilizers, and yeast nutrients.' }}
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -57,9 +66,9 @@
         <div class="row align-items-center g-5">
             <div class="col-12 col-xl-7">
                 <span class="src-section-badge mb-2">Essential Inorganic Salts</span>
-                <h3 class="src-section-title mb-4">Ammonium Phosphate</h3>
+                <h3 class="src-section-title mb-4">{{ $product->section_heading ?: $product->name ?: 'Ammonium Phosphate' }}</h3>
                 <p class="text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                    Ammonium Phosphate is a white solid that possessing very less ammonium odor. The mentioned compound finds implementation as the best source to obtain Nitrogen and Phosphorous. Due to composition, it is widely used in the agricultural industry for making fertilizers. Keeping this aspect in view, we offer an extensive range of Ammonium Phosphate to be used for varied applications. Being highly unstable in nature, it is an ideal choice to be used for several scientific research. The offered array is highly soluble in nature.
+                    {!! $product->description !!}
                 </p>
 
                 <!-- Key Characteristics Card -->
@@ -69,22 +78,12 @@
                         <h4 class="mb-0 fw-bold fs-5 text-navy-900" style="font-family: var(--src-font-heading);">Key Characteristics:</h4>
                     </div>
                     <ul class="row g-3 list-unstyled mb-0">
+                        @foreach(($product->category_uses ?? []) as $useText)
                         <li class="col-12 col-md-6 d-flex align-items-start gap-2">
                             <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Can be availed in white crystals or white powder</span>
+                            <span class="text-secondary">{{ $useText }}</span>
                         </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Possess density of 1800 kg per metric cube</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">pH level is slightly acidic that ranges between 4 to 4.5</span>
-                        </li>
-                        <li class="col-12 col-md-6 d-flex align-items-start gap-2">
-                            <i class="bi bi-arrow-right-circle text-primary mt-1"></i>
-                            <span class="text-secondary">Extremely insoluble in acetone</span>
-                        </li>
+                        @endforeach
                     </ul>
                 </div>
             </div>
@@ -92,7 +91,7 @@
             <div class="col-12 col-xl-5">
                 <div class="position-relative">
                     <div class="rounded-4 overflow-hidden shadow-lg border">
-                        <img src="{{ asset('assets/images/banners/2.jpg') }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
+                        <img src="{{ $product->category_banner_image_url }}" alt="backgrounds" class="w-100 object-fit-cover" style="max-height: 440px;" loading="lazy">
                     </div>
                     <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-white rounded-3 shadow-sm border d-flex align-items-center gap-3">
                         <div class="fs-1 text-primary"><i class="bi bi-patch-check-fill"></i></div>
@@ -183,7 +182,15 @@
                 </div>
 
                 @php
-                    $extraAmmoniumShowcase = \App\Models\Product::where('category', 'Ammonium Phosphate')->where('is_category', false)->whereNull('blade_view')->where('status', 'published')->get();
+                    $legacyAmmoniumSlugs = [
+                        'monoammonium-phosphate', 'di-ammonium-phosphate'
+                    ];
+                    $extraAmmoniumShowcase = \App\Models\Product::where('category', 'Ammonium Phosphate')
+                        ->where('is_category', false)
+                        ->whereNotIn('slug', $legacyAmmoniumSlugs)
+                        ->where('status', 'published')
+                        ->orderBy('sort_order')
+                        ->get();
                 @endphp
                 @foreach($extraAmmoniumShowcase as $eap)
                 <div class="swiper-slide h-auto">

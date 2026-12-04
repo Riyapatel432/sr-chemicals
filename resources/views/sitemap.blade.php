@@ -119,6 +119,7 @@
                         <li><a href="{{ route('mono_potassium_phosphate') }}"><i class="bi bi-chevron-right"></i> Mono Potassium Phosphate</a></li>
                         <li><a href="{{ route('di_potassium_phosphate') }}"><i class="bi bi-chevron-right"></i> Di Potassium Phosphate</a></li>
                         <li><a href="{{ route('tetra_potassium_pyro_phosphate') }}"><i class="bi bi-chevron-right"></i> Tetra Potassium Pyro Phosphate</a></li>
+                        <li><a href="{{ route('tri_potassium_phosphate_anhydrous') }}"><i class="bi bi-chevron-right"></i> Tri Potassium Phosphate Anhydrous</a></li>
                     </ul>
 
                     <div class="src-sitemap-header">

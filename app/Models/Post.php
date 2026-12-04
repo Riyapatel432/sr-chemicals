@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\ResolvesAssetUrls;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
@@ -9,32 +10,44 @@ use Illuminate\Support\Str;
 class Post extends Model
 {
     use HasFactory;
+    use ResolvesAssetUrls;
 
     protected $fillable = [
         'title',
+        'card_title',
         'slug',
         'category',
+        'card_badge',
         'author',
         'read_time',
         'published_date',
         'featured_image',
         'image_alt',
+        'hero_bg_image',
+        'breadcrumb_label',
         'excerpt',
         'content',
+        'sidebar_html',
+        'related_html',
         'blade_view',
+        'is_migrated',
         'status',
+        'sort_order',
         'meta_title',
         'meta_description',
         'meta_keywords',
         'canonical_url',
         'og_title',
         'og_description',
+        'og_url',
         'og_image',
         'schema_markup',
     ];
 
     protected $casts = [
         'published_date' => 'date',
+        'is_migrated' => 'boolean',
+        'sort_order' => 'integer',
     ];
 
     /**
@@ -58,23 +71,19 @@ class Post extends Model
      */
     public function getFeaturedImageUrlAttribute(): string
     {
-        if (empty($this->featured_image)) {
-            return asset('assets/images/blog/inorganic-chemicals-manufacturer.png');
+        return static::resolveMediaUrl($this->featured_image, 'assets/images/blog/inorganic-chemicals-manufacturer.png', 'uploads/blog');
+    }
+
+    /**
+     * Get clean URL for hero background image.
+     */
+    public function getHeroBgImageUrlAttribute(): string
+    {
+        if (empty($this->hero_bg_image)) {
+            return $this->featured_image_url;
         }
 
-        if (Str::startsWith($this->featured_image, ['http://', 'https://'])) {
-            return $this->featured_image;
-        }
-
-        if (Str::startsWith($this->featured_image, 'assets/')) {
-            return asset($this->featured_image);
-        }
-
-        if (Str::startsWith($this->featured_image, 'uploads/')) {
-            return asset($this->featured_image);
-        }
-
-        return asset('uploads/blog/' . ltrim($this->featured_image, '/'));
+        return static::resolveMediaUrl($this->hero_bg_image, 'assets/images/blog/single/1.jpg', 'uploads/blog');
     }
 
     /**

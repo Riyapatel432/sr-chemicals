@@ -23,12 +23,24 @@ class ProductFrontendController extends Controller
             abort(404);
         }
 
-        // If this product is linked to a dedicated customized blade view, render it
+        // Category Hub pages keep their specialized showroom layout while reading SEO/content from $product
+        if ($product->is_category) {
+            $categoryViewMap = [
+                'sodium-phosphate' => 'sodium_phosphate',
+                'potassium-phosphate' => 'potassium_phosphate',
+                'ammonium-phosphate' => 'ammonium_phosphate',
+            ];
+            if (isset($categoryViewMap[$product->slug]) && view()->exists($categoryViewMap[$product->slug])) {
+                return view($categoryViewMap[$product->slug], compact('product'));
+            }
+        }
+
+        // If a custom blade view is explicitly set and exists, render it
         if ($product->blade_view && view()->exists($product->blade_view)) {
             return view($product->blade_view, compact('product'));
         }
 
-        // Otherwise render the dynamic product template
+        // Render the dynamic product template
         return view('product_single', compact('product'));
     }
 }

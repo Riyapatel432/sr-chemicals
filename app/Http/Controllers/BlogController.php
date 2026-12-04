@@ -12,7 +12,10 @@ class BlogController extends Controller
      */
     public function index(Request $request)
     {
-        $posts = Post::published()->orderBy('published_date', 'desc')->get();
+        $posts = Post::published()
+            ->orderBy('sort_order', 'asc')
+            ->orderBy('published_date', 'desc')
+            ->get();
         return view('blog', compact('posts'));
     }
 

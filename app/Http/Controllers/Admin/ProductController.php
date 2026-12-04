@@ -82,34 +82,7 @@ class ProductController extends Controller
             }
         }
 
-        $validated = $request->validate([
-            'name' => 'required|string|max:255',
-            'slug' => 'nullable|string|max:255|unique:products,slug',
-            'category' => 'required|string|max:100',
-            'is_category' => 'nullable|boolean',
-            'chemical_name' => 'nullable|string|max:255',
-            'chemical_formula' => 'nullable|string|max:100',
-            'cas_number' => 'nullable|string|max:100',
-            'grade' => 'required|string|max:100',
-            'hero_tag' => 'nullable|string|max:255',
-            'excerpt' => 'required|string',
-            'description' => 'required|string',
-            'specifications' => 'nullable|string',
-            'applications' => 'nullable|string',
-            'packaging' => 'nullable|string|max:255',
-            'image_file' => 'nullable|image|mimes:jpeg,png,jpg,webp,gif|max:5120',
-            'featured_image' => 'nullable|string|max:255',
-            'image_alt' => 'nullable|string|max:255',
-            'status' => 'required|in:published,draft',
-            'meta_title' => 'nullable|string|max:255',
-            'meta_description' => 'nullable|string',
-            'meta_keywords' => 'nullable|string',
-            'canonical_url' => 'nullable|url|max:255',
-            'og_title' => 'nullable|string|max:255',
-            'og_description' => 'nullable|string',
-            'og_image' => 'nullable|string|max:255',
-            'schema_markup' => 'nullable|string',
-        ], $this->validationMessages());
+        $validated = $this->validateProduct($request);
 
         // Clean or auto-generate slug
         $slug = !empty($validated['slug']) ? Str::slug($validated['slug']) : Str::slug($validated['name']);
@@ -157,6 +130,8 @@ class ProductController extends Controller
         }
 
         unset($validated['image_file']);
+        $this->applyStructuredFields($request, $validated);
+        $validated['sort_order'] = (Product::max('sort_order') ?? 0) + 1;
 
         $product = Product::create($validated);
 
@@ -184,34 +159,7 @@ class ProductController extends Controller
             }
         }
 
-        $validated = $request->validate([
-            'name' => 'required|string|max:255',
-            'slug' => 'required|string|max:255|unique:products,slug,' . $product->id,
-            'category' => 'required|string|max:100',
-            'is_category' => 'nullable|boolean',
-            'chemical_name' => 'nullable|string|max:255',
-            'chemical_formula' => 'nullable|string|max:100',
-            'cas_number' => 'nullable|string|max:100',
-            'grade' => 'required|string|max:100',
-            'hero_tag' => 'nullable|string|max:255',
-            'excerpt' => 'required|string',
-            'description' => 'required|string',
-            'specifications' => 'nullable|string',
-            'applications' => 'nullable|string',
-            'packaging' => 'nullable|string|max:255',
-            'image_file' => 'nullable|image|mimes:jpeg,png,jpg,webp,gif|max:5120',
-            'featured_image' => 'nullable|string|max:255',
-            'image_alt' => 'nullable|string|max:255',
-            'status' => 'required|in:published,draft',
-            'meta_title' => 'nullable|string|max:255',
-            'meta_description' => 'nullable|string',
-            'meta_keywords' => 'nullable|string',
-            'canonical_url' => 'nullable|url|max:255',
-            'og_title' => 'nullable|string|max:255',
-            'og_description' => 'nullable|string',
-            'og_image' => 'nullable|string|max:255',
-            'schema_markup' => 'nullable|string',
-        ], $this->validationMessages());
+        $validated = $this->validateProduct($request, $product);
 
         $validated['slug'] = Str::slug($validated['slug']);
         $validated['is_category'] = $request->boolean('is_category');
@@ -229,6 +177,7 @@ class ProductController extends Controller
         }
 
         unset($validated['image_file']);
+        $this->applyStructuredFields($request, $validated, $product);
 
         $product->update($validated);
 
@@ -256,6 +205,100 @@ class ProductController extends Controller
 
         $statusLabel = ucfirst($product->status);
         return back()->with('success', "Product '{$product->name}' is now {$statusLabel}.");
+    }
+
+    /**
+     * Validate product input consistently for create and update requests.
+     */
+    protected function validateProduct(Request $request, ?Product $product = null): array
+    {
+        $slugRule = $product
+            ? 'required|string|max:255|unique:products,slug,' . $product->id
+            : 'nullable|string|max:255|unique:products,slug';
+
+        return $request->validate([
+            'name' => 'required|string|max:255',
+            'slug' => $slugRule,
+            'category' => 'required|string|max:100',
+            'is_category' => 'nullable|boolean',
+            'chemical_name' => 'nullable|string|max:255',
+            'chemical_formula' => 'nullable|string|max:100',
+            'cas_number' => 'nullable|string|max:100',
+            'grade' => 'required|string|max:100',
+            'hero_tag' => 'nullable|string|max:255',
+            'hero_subtitle' => 'nullable|string',
+            'prod_pill' => 'nullable|string|max:255',
+            'section_heading' => 'nullable|string|max:255',
+            'category_banner_image' => 'nullable|string|max:255',
+            'excerpt' => 'required|string',
+            'description' => 'required|string',
+            'specifications' => 'nullable|string',
+            'applications' => 'nullable|string',
+            'packaging' => 'nullable|string|max:255',
+            'image_file' => 'nullable|image|mimes:jpeg,png,jpg,webp,gif|max:5120',
+            'featured_image' => 'nullable|string|max:255',
+            'image_alt' => 'nullable|string|max:255',
+            'status' => 'required|in:published,draft',
+            'meta_title' => 'nullable|string|max:255',
+            'meta_description' => 'nullable|string',
+            'meta_keywords' => 'nullable|string',
+            'canonical_url' => 'nullable|url|max:255',
+            'og_title' => 'nullable|string|max:255',
+            'og_description' => 'nullable|string',
+            'og_url' => 'nullable|string|max:255',
+            'og_image' => 'nullable|string|max:255',
+            'schema_markup' => 'nullable|string',
+        ], $this->validationMessages());
+    }
+
+    /**
+     * Extract structured repeater/tab fields from the admin form submission.
+     */
+    protected function applyStructuredFields(Request $request, array &$validated, ?Product $existing = null): void
+    {
+        if ($request->boolean('quick_details_submitted')) {
+            $labels = $request->input('quick_details_label', []);
+            $values = $request->input('quick_details_value', []);
+            $details = [];
+            foreach ($labels as $idx => $label) {
+                $l = trim((string) $label);
+                $v = trim((string) ($values[$idx] ?? ''));
+                if ($l !== '' || $v !== '') {
+                    $details[] = ['label' => $l, 'value' => $v];
+                }
+            }
+            $validated['quick_details'] = $details;
+        }
+
+        if ($request->boolean('spec_tabs_submitted')) {
+            $titles = $request->input('spec_tabs_title', []);
+            $icons = $request->input('spec_tabs_icon', []);
+            $htmls = $request->input('spec_tabs_html', []);
+            $tags = $request->input('spec_tabs_heading_tag', []);
+            $tabs = [];
+            foreach ($titles as $idx => $title) {
+                $t = trim((string) $title);
+                $icon = trim((string) ($icons[$idx] ?? 'bi-table')) ?: 'bi-table';
+                $html = trim((string) ($htmls[$idx] ?? ''));
+                $tag = (($tags[$idx] ?? 'h6') === 'div') ? 'div' : 'h6';
+                if ($t !== '' || $html !== '') {
+                    $tabs[] = ['title' => $t ?: 'Specifications', 'icon' => $icon, 'heading_tag' => $tag, 'html' => $html];
+                }
+            }
+            $validated['spec_tabs'] = $tabs;
+        }
+
+        if ($request->boolean('category_uses_submitted')) {
+            $lines = preg_split('/\r\n|\r|\n/', (string) $request->input('category_uses_text', ''));
+            $validated['category_uses'] = array_values(array_filter(array_map('trim', $lines), fn($line) => $line !== ''));
+        }
+
+        // Keep section_heading in sync when renaming a product unless the admin customized it separately
+        if ($existing && empty($validated['section_heading']) && $validated['name'] !== $existing->name) {
+            $validated['section_heading'] = $validated['name'];
+        } elseif ($existing && $validated['name'] !== $existing->name && ($validated['section_heading'] ?? '') === $existing->section_heading) {
+            $validated['section_heading'] = $validated['name'];
+        }
     }
 
     /**

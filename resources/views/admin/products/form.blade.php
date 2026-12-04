@@ -228,6 +228,127 @@
                 </div>
             </div>
 
+            {{-- Dynamic Page Sections: Hero & Quick Details & Spec Tabs --}}
+            <div class="card-custom mb-4 p-4">
+                <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                    <div>
+                        <h5 class="fw-bold mb-0"><i class="bi bi-layout-text-window me-2 text-primary"></i>Dynamic Hero &amp; Product Details Card</h5>
+                        <small class="text-muted">Manage the hero subtitle, product badge pill, and right-side Product Details table.</small>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <label for="prod_pill" class="form-label fw-semibold small text-secondary">Image Card Badge Pill</label>
+                        <input type="text" class="form-control form-control-sm" id="prod_pill" name="prod_pill" value="{{ old('prod_pill', $product->prod_pill) }}" placeholder="e.g. Pure Grade • Panoli GIDC">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="section_heading" class="form-label fw-semibold small text-secondary">Overview Section Heading (H3)</label>
+                        <input type="text" class="form-control form-control-sm" id="section_heading" name="section_heading" value="{{ old('section_heading', $product->section_heading) }}" placeholder="Defaults to Product Name">
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="hero_subtitle" class="form-label fw-semibold small text-secondary">Hero Subtitle Text</label>
+                    <textarea class="form-control form-control-sm" id="hero_subtitle" name="hero_subtitle" rows="2" placeholder="Manufacturer and bulk exporter of...">{{ old('hero_subtitle', $product->hero_subtitle) }}</textarea>
+                </div>
+
+                {{-- Quick Details Repeater --}}
+                <input type="hidden" name="quick_details_submitted" value="1">
+                <div class="d-flex align-items-center justify-content-between mb-2 mt-3">
+                    <label class="form-label fw-bold small text-secondary mb-0">Product Details Card Rows (Key / Value)</label>
+                    <button type="button" class="btn btn-sm btn-outline-primary py-0" id="btnAddQuickDetail">
+                        <i class="bi bi-plus-circle me-1"></i> Add Detail Row
+                    </button>
+                </div>
+                <div id="quickDetailsContainer" class="d-flex flex-column gap-2 mb-2">
+                    @php
+                        $qdRows = old('quick_details_label')
+                            ? collect(old('quick_details_label'))->map(fn($l, $i) => ['label' => $l, 'value' => old('quick_details_value')[$i] ?? ''])->all()
+                            : ($product->quick_details ?? []);
+                    @endphp
+                    @foreach($qdRows as $row)
+                    <div class="row g-2 align-items-center quick-detail-row">
+                        <div class="col-5">
+                            <input type="text" class="form-control form-control-sm" name="quick_details_label[]" value="{{ $row['label'] ?? '' }}" placeholder="Parameter (e.g. Ph Level)">
+                        </div>
+                        <div class="col-6">
+                            <input type="text" class="form-control form-control-sm" name="quick_details_value[]" value="{{ $row['value'] ?? '' }}" placeholder="Value (e.g. 4.3 to 4.7)">
+                        </div>
+                        <div class="col-1 text-end">
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-remove-row" title="Remove row"><i class="bi bi-trash"></i></button>
+                        </div>
+                    </div>
+                    @endforeach
+                </div>
+                <small class="text-muted" style="font-size: 11px;">Rendered inside the "Product Details:" panel on the product detail page.</small>
+            </div>
+
+            {{-- Dynamic Specification Tabs --}}
+            <div class="card-custom mb-4 p-4">
+                <input type="hidden" name="spec_tabs_submitted" value="1">
+                <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                    <div>
+                        <h5 class="fw-bold mb-0"><i class="bi bi-table me-2 text-primary"></i>Dynamic Specification Tabs</h5>
+                        <small class="text-muted">Manage the interactive tabs (e.g. Price &amp; Quantity, Product Specifications, Product Description).</small>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-outline-primary" id="btnAddSpecTab">
+                        <i class="bi bi-plus-circle me-1"></i> Add Tab
+                    </button>
+                </div>
+
+                <div id="specTabsContainer" class="d-flex flex-column gap-3">
+                    @php
+                        $specTabs = old('spec_tabs_title')
+                            ? collect(old('spec_tabs_title'))->map(fn($t, $i) => [
+                                'title' => $t,
+                                'icon' => old('spec_tabs_icon')[$i] ?? 'bi-table',
+                                'html' => old('spec_tabs_html')[$i] ?? '',
+                            ])->all()
+                            : ($product->spec_tabs ?? []);
+                    @endphp
+                    @foreach($specTabs as $idx => $tab)
+                    <div class="border rounded p-3 bg-light spec-tab-item">
+                        <input type="hidden" name="spec_tabs_heading_tag[]" value="{{ $tab['heading_tag'] ?? 'h6' }}">
+                        <div class="row g-2 align-items-center mb-2">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold mb-1">Tab Title</label>
+                                <input type="text" class="form-control form-control-sm" name="spec_tabs_title[]" value="{{ $tab['title'] ?? '' }}" placeholder="e.g. Product Specifications">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label small fw-semibold mb-1">Bootstrap Icon Class</label>
+                                <input type="text" class="form-control form-control-sm font-monospace" name="spec_tabs_icon[]" value="{{ $tab['icon'] ?? 'bi-table' }}" placeholder="bi-table">
+                            </div>
+                            <div class="col-md-2 text-end pt-3">
+                                <button type="button" class="btn btn-sm btn-outline-danger btn-remove-tab"><i class="bi bi-trash me-1"></i>Remove</button>
+                            </div>
+                        </div>
+                        <label class="form-label small fw-semibold mb-1">Tab Content (HTML)</label>
+                        <textarea class="form-control form-control-sm font-monospace" name="spec_tabs_html[]" rows="5" style="font-size: 12px;">{{ $tab['html'] ?? '' }}</textarea>
+                    </div>
+                    @endforeach
+                </div>
+            </div>
+
+            {{-- Category Uses (for Category Hub Pages) --}}
+            <div class="card-custom mb-4 p-4">
+                <input type="hidden" name="category_uses_submitted" value="1">
+                <a class="text-decoration-none fw-bold d-flex align-items-center justify-content-between text-dark" data-bs-toggle="collapse" href="#categoryHubCollapse" role="button">
+                    <span><i class="bi bi-list-check me-2 text-primary"></i>Category Hub Uses &amp; Banner <span class="text-muted fw-normal small">(For Category Overview Pages)</span></span>
+                    <i class="bi bi-chevron-down"></i>
+                </a>
+                <div class="collapse {{ $product->is_category ? 'show' : '' }} mt-3" id="categoryHubCollapse">
+                    <div class="mb-3">
+                        <label for="category_uses_text" class="form-label fw-semibold small text-secondary">Key Uses / Characteristics (One bullet point per line)</label>
+                        <textarea class="form-control form-control-sm" id="category_uses_text" name="category_uses_text" rows="5">{{ old('category_uses_text', implode("\n", $product->category_uses ?? [])) }}</textarea>
+                    </div>
+                    <div>
+                        <label for="category_banner_image" class="form-label fw-semibold small text-secondary">Category Overview Banner Image URL</label>
+                        <input type="text" class="form-control form-control-sm font-monospace" id="category_banner_image" name="category_banner_image" value="{{ old('category_banner_image', $product->category_banner_image) }}" placeholder="e.g. https://srchems.com/assets/images/banners/1.jpg">
+                    </div>
+                </div>
+            </div>
+
             {{-- SEO & Google SERP Preview Card --}}
             <div class="card-custom mb-4 p-4 border-start border-4 border-primary">
                 <div class="d-flex align-items-center justify-content-between mb-3">
@@ -748,6 +869,66 @@ document.addEventListener('DOMContentLoaded', function () {
                         firstInvalid.focus();
                     }
                 }
+            }
+        });
+    }
+
+    // Dynamic Quick Details Repeater
+    const quickDetailsContainer = document.getElementById('quickDetailsContainer');
+    const btnAddQuickDetail = document.getElementById('btnAddQuickDetail');
+    if (btnAddQuickDetail && quickDetailsContainer) {
+        btnAddQuickDetail.addEventListener('click', function () {
+            const row = document.createElement('div');
+            row.className = 'row g-2 align-items-center quick-detail-row';
+            row.innerHTML = `
+                <div class="col-5">
+                    <input type="text" class="form-control form-control-sm" name="quick_details_label[]" placeholder="Parameter (e.g. Ph Level)">
+                </div>
+                <div class="col-6">
+                    <input type="text" class="form-control form-control-sm" name="quick_details_value[]" placeholder="Value (e.g. 4.3 to 4.7)">
+                </div>
+                <div class="col-1 text-end">
+                    <button type="button" class="btn btn-sm btn-outline-danger btn-remove-row" title="Remove row"><i class="bi bi-trash"></i></button>
+                </div>`;
+            quickDetailsContainer.appendChild(row);
+        });
+        quickDetailsContainer.addEventListener('click', function (e) {
+            const btn = e.target.closest('.btn-remove-row');
+            if (btn) {
+                btn.closest('.quick-detail-row').remove();
+            }
+        });
+    }
+
+    // Dynamic Specification Tabs Builder
+    const specTabsContainer = document.getElementById('specTabsContainer');
+    const btnAddSpecTab = document.getElementById('btnAddSpecTab');
+    if (btnAddSpecTab && specTabsContainer) {
+        btnAddSpecTab.addEventListener('click', function () {
+            const item = document.createElement('div');
+            item.className = 'border rounded p-3 bg-light spec-tab-item';
+            item.innerHTML = `
+                <div class="row g-2 align-items-center mb-2">
+                    <div class="col-md-6">
+                        <label class="form-label small fw-semibold mb-1">Tab Title</label>
+                        <input type="text" class="form-control form-control-sm" name="spec_tabs_title[]" placeholder="e.g. Product Specifications">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label small fw-semibold mb-1">Bootstrap Icon Class</label>
+                        <input type="text" class="form-control form-control-sm font-monospace" name="spec_tabs_icon[]" value="bi-table" placeholder="bi-table">
+                    </div>
+                    <div class="col-md-2 text-end pt-3">
+                        <button type="button" class="btn btn-sm btn-outline-danger btn-remove-tab"><i class="bi bi-trash me-1"></i>Remove</button>
+                    </div>
+                </div>
+                <label class="form-label small fw-semibold mb-1">Tab Content (HTML)</label>
+                <textarea class="form-control form-control-sm font-monospace" name="spec_tabs_html[]" rows="5" style="font-size: 12px;"></textarea>`;
+            specTabsContainer.appendChild(item);
+        });
+        specTabsContainer.addEventListener('click', function (e) {
+            const btn = e.target.closest('.btn-remove-tab');
+            if (btn) {
+                btn.closest('.spec-tab-item').remove();
             }
         });
     }

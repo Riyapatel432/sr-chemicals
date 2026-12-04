@@ -103,7 +103,10 @@ class UserController extends Controller
 
     public function blog(Request $request)
     {
-        $posts = \App\Models\Post::published()->orderBy('published_date', 'desc')->get();
+        $posts = \App\Models\Post::published()
+            ->orderBy('sort_order', 'asc')
+            ->orderBy('published_date', 'desc')
+            ->get();
         return view('blog', compact('posts'));
     }
 
