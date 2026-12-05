@@ -245,7 +245,7 @@
                         <div class="src-showroom-img-wrap">
                             <span class="src-showroom-badge">SAPP</span>
                             <a href="{{ route('sodium_acid_pyrophosphate') }}">
-                                <img src="{{ asset('assets/images/product/sodium_acid_pyrophosphate.jpeg') }}" alt="post image" loading="lazy">
+                                <img src="{{ asset('assets/images/product/sodium_acid_pyrophosphate.png') }}" alt="Sodium Acid Pyrophosphate" loading="lazy">
                             </a>
                         </div>
                         <div class="src-showroom-body">
@@ -274,7 +274,7 @@
                         <div class="src-showroom-img-wrap">
                             <span class="src-showroom-badge">TSPP</span>
                             <a href="{{ route('tetra_sodium_pyro_phosphate') }}">
-                                <img src="{{ asset('assets/images/product/tetra_sodium_pyro_phoshpate.jpeg') }}" alt="post image" loading="lazy">
+                                <img src="{{ asset('assets/images/product/tetra_sodium_pyro_phoshpate.png') }}" alt="Tetra Sodium Pyro Phosphate" loading="lazy">
                             </a>
                         </div>
                         <div class="src-showroom-body">
