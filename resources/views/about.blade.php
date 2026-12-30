@@ -763,43 +763,118 @@
     </div>
 </section>
 
+@if(isset($locations) && $locations->isNotEmpty())
 <!-- ========================
-    Vietnam Export Service Section
+    Dynamic Global Export Locations Section (Managed from Admin Panel)
 =========================== -->
-<section class="py-5 bg-white border-bottom">
+<section class="py-5 bg-white border-bottom" id="locations">
     <div class="container-fluid px-lg-5">
-        <div class="p-4 p-lg-5 rounded-4 border shadow-sm" style="background: linear-gradient(135deg, #f8fafc 0%, #edf4fc 100%);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="badge bg-primary text-white text-uppercase px-3 py-2 fw-bold small mb-2">
-                        <i class="bi bi-globe-asia-australia me-1"></i> Global Export Division
-                    </span>
-                    <h3 class="fs-3 fw-bold text-dark mb-3">Bulk Chemical Export &amp; Supply to Vietnam</h3>
-                    <p class="text-muted mb-3" style="line-height: 1.8; font-size: 1rem;">
-                        S R Chemicals operates dedicated export corridors supplying high-purity inorganic phosphate salts direct from our Panoli, Gujarat plant to major industrial regions in Vietnam. We cater to industrial processing, water treatment, and textile dyeing hubs across <strong>Ho Chi Minh City</strong> (Binh Duong, Dong Nai), <strong>Hai Phong</strong>, and <strong>Da Nang</strong> with custom moisture-proof packaging and fast port transit.
-                    </p>
-                    <div class="d-flex flex-wrap gap-2">
-                        <span class="badge bg-white text-dark border px-3 py-2 fw-semibold">
-                            <i class="bi bi-geo-alt-fill text-primary me-1"></i> Ho Chi Minh City
-                        </span>
-                        <span class="badge bg-white text-dark border px-3 py-2 fw-semibold">
-                            <i class="bi bi-geo-alt-fill text-primary me-1"></i> Hai Phong
-                        </span>
-                        <span class="badge bg-white text-dark border px-3 py-2 fw-semibold">
-                            <i class="bi bi-geo-alt-fill text-primary me-1"></i> Da Nang
-                        </span>
+        @if($locations->count() === 1)
+            @php $loc = $locations->first(); @endphp
+            <div class="p-4 p-lg-5 rounded-4 border shadow-sm" style="background: linear-gradient(135deg, #f8fafc 0%, #edf4fc 100%);">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        @if($loc->badge_text)
+                            <span class="badge bg-primary text-white text-uppercase px-3 py-2 fw-bold small mb-2">
+                                <i class="bi {{ $loc->badge_icon ?: 'bi-globe2' }} me-1"></i> {{ $loc->badge_text }}
+                            </span>
+                        @endif
+                        <h3 class="fs-3 fw-bold text-dark mb-3">{{ $loc->title }}</h3>
+                        @if($loc->description)
+                            <p class="text-muted mb-3" style="line-height: 1.8; font-size: 1rem;">{{ $loc->description }}</p>
+                        @endif
+                        @if(!empty($loc->hubs_list))
+                            <div class="d-flex flex-wrap gap-2">
+                                @foreach($loc->hubs_list as $hub)
+                                    <span class="badge bg-white text-dark border px-3 py-2 fw-semibold">
+                                        <i class="bi bi-geo-alt-fill text-primary me-1"></i> {{ $hub }}
+                                    </span>
+                                @endforeach
+                            </div>
+                        @endif
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        @if($loc->page_url)
+                            <a href="{{ $loc->resolved_url }}" class="src-btn-primary">
+                                <span>{{ $loc->button_label ?: 'Explore Export Services' }}</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        @endif
                     </div>
                 </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="{{ route('chemical_exporter_supplier_vietnam') }}" class="src-btn-primary">
-                        <span>Explore Our Vietnam Export Services</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
+            </div>
+        @else
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+                <div>
+                    <span class="src-subheading">Global Export Division</span>
+                    <h2 class="src-title mb-1">Global Export Locations</h2>
+                    <p class="src-desc mb-0">Dedicated international trade corridors supplying high-purity inorganic phosphate salts directly from our Panoli GIDC, Gujarat facility.</p>
                 </div>
             </div>
-        </div>
+
+            <div class="row g-4">
+                @foreach($locations as $loc)
+                    <div class="col-lg-6">
+                        <div class="h-100 rounded-4 border shadow-sm overflow-hidden d-flex flex-column" style="background: linear-gradient(135deg, #f8fafc 0%, #edf4fc 100%);">
+                            @if($loc->image_url)
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="{{ $loc->image_url }}"
+                                         alt="{{ $loc->name }} - {{ $loc->title }}"
+                                         class="w-100 h-100"
+                                         style="object-fit: cover;"
+                                         loading="lazy"
+                                         onerror="this.parentElement.style.display='none'">
+                                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, rgba(12,30,61,0.12) 0%, rgba(12,30,61,0.55) 100%);"></div>
+                                    @if($loc->badge_text)
+                                        <span class="position-absolute top-0 start-0 m-3 badge bg-primary text-white text-uppercase px-3 py-2 fw-bold small shadow-sm">
+                                            <i class="bi {{ $loc->badge_icon ?: 'bi-globe2' }} me-1"></i> {{ $loc->badge_text }}
+                                        </span>
+                                    @endif
+                                </div>
+                            @endif
+
+                            <div class="p-4 d-flex flex-column flex-grow-1">
+                                @if(!$loc->image_url && $loc->badge_text)
+                                    <div class="mb-2">
+                                        <span class="badge bg-primary text-white text-uppercase px-3 py-2 fw-bold small">
+                                            <i class="bi {{ $loc->badge_icon ?: 'bi-globe2' }} me-1"></i> {{ $loc->badge_text }}
+                                        </span>
+                                    </div>
+                                @endif
+
+                                <h3 class="fs-4 fw-bold text-dark mb-2">{{ $loc->title }}</h3>
+
+                                @if($loc->description)
+                                    <p class="text-muted mb-3" style="line-height: 1.75; font-size: 0.96rem;">{{ $loc->description }}</p>
+                                @endif
+
+                                @if(!empty($loc->hubs_list))
+                                    <div class="d-flex flex-wrap gap-2 mb-4">
+                                        @foreach($loc->hubs_list as $hub)
+                                            <span class="badge bg-white text-dark border px-3 py-2 fw-semibold">
+                                                <i class="bi bi-geo-alt-fill text-primary me-1"></i> {{ $hub }}
+                                            </span>
+                                        @endforeach
+                                    </div>
+                                @endif
+
+                                @if($loc->page_url)
+                                    <div class="mt-auto">
+                                        <a href="{{ $loc->resolved_url }}" class="src-btn-primary">
+                                            <span>{{ $loc->button_label ?: ('Explore ' . $loc->name . ' Export Services') }}</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                @endif
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        @endif
     </div>
 </section>
+@endif
 
 <!-- ========================
     Blog CTA Section

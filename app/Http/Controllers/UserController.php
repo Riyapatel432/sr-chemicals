@@ -13,7 +13,8 @@ class UserController extends Controller
 
     public function about(Request $request)
     {
-        return view('about');
+        $locations = \App\Models\Location::active()->ordered()->get();
+        return view('about', compact('locations'));
     }
 
     public function our_products(Request $request)
@@ -218,6 +219,16 @@ class UserController extends Controller
     public function chemical_exporter_supplier_thailand(Request $request)
     {
         return view('chemical_exporter_supplier_thailand');
+    }
+
+    public function chemical_exporter_supplier_north_america(Request $request)
+    {
+        return view('chemical_exporter_supplier_north_america');
+    }
+
+    public function chemical_exporter_supplier_south_america(Request $request)
+    {
+        return view('chemical_exporter_supplier_south_america');
     }
 
     public function contact_us(Request $request)

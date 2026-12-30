@@ -5,7 +5,6 @@
     <meta name="description" content="Premier Indian manufacturer &amp; bulk exporter of SR Chems inorganic phosphate salts to Thailand. Serving industrial processing, water treatment, &amp; manufacturing in Bangkok, Rayong, &amp; Chonburi.">
     <meta name="keywords" content="SR Chems phosphate exporter Thailand, Phosphate salt supplier Bangkok, Sodium Hexametaphosphate supplier Thailand, SR Chems DKP MSP supplier Thailand, Bulk industrial chemical importer Thailand">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://srchems.com/srchems-chemical-exporter-supplier-thailand">
     <meta property="og:title" content="SR Chems Chemical Supplier &amp; Exporter to Thailand | S R Chemicals">
     <meta property="og:description" content="Premier Indian manufacturer &amp; bulk exporter of SR Chems inorganic phosphate salts to Thailand. Serving industrial processing, water treatment, &amp; manufacturing in Bangkok, Rayong, &amp; Chonburi.">
     <meta property="og:url" content="https://srchems.com/srchems-chemical-exporter-supplier-thailand">

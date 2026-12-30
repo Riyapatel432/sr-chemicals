@@ -6,7 +6,7 @@
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="Sitemap | S R Chemicals">
     <meta property="og:description" content="HTML Sitemap for S R Chemicals - Browse all pages including products, blog, and contact information.">
-    <meta property="og:url" content="https://www.srchems.com/sitemap">
+    <meta property="og:url" content="https://srchems.com/sitemap">
     <meta property="og:type" content="website">
     <meta property="og:image" content="{{ asset('assets/images/logo/logo.1.jpg') }}">
 @endsection
@@ -79,8 +79,21 @@
                         <h4>Locations</h4>
                     </div>
                     <ul class="src-sitemap-list">
-                        <li><a href="{{ route('chemical_exporter_supplier_vietnam') }}"><i class="bi bi-chevron-right"></i> Vietnam Chemical Export Services</a></li>
-                        <li><a href="{{ route('chemical_exporter_supplier_thailand') }}"><i class="bi bi-chevron-right"></i> Thailand Chemical Export Services</a></li>
+                        @php
+                            try {
+                                $sitemapLocations = \App\Models\Location::active()->ordered()->get();
+                            } catch (\Throwable $e) {
+                                $sitemapLocations = collect();
+                            }
+                        @endphp
+                        @forelse($sitemapLocations as $sLoc)
+                            <li><a href="{{ $sLoc->resolved_url }}"><i class="bi bi-chevron-right"></i> {{ $sLoc->name }} Chemical Export Services</a></li>
+                        @empty
+                            <li><a href="{{ route('chemical_exporter_supplier_vietnam') }}"><i class="bi bi-chevron-right"></i> Vietnam Chemical Export Services</a></li>
+                            <li><a href="{{ route('chemical_exporter_supplier_thailand') }}"><i class="bi bi-chevron-right"></i> Thailand Chemical Export Services</a></li>
+                            <li><a href="{{ route('chemical_exporter_supplier_north_america') }}"><i class="bi bi-chevron-right"></i> North America Chemical Export Services</a></li>
+                            <li><a href="{{ route('chemical_exporter_supplier_south_america') }}"><i class="bi bi-chevron-right"></i> South America Chemical Export Services</a></li>
+                        @endforelse
                     </ul>
                 </div>
             </div>
@@ -162,6 +175,8 @@
                         <li><a href="{{ route('blog_bulk_srchems_phosphates_sourcing_vietnam') }}"><i class="bi bi-chevron-right"></i> Bulk Sourcing Guide: India to Vietnam</a></li>
                         <li><a href="{{ route('blog_srchems_phosphates_thailand') }}"><i class="bi bi-chevron-right"></i> Phosphates for Scale Control in Thailand</a></li>
                         <li><a href="{{ route('blog_bulk_srchems_phosphates_sourcing_thailand') }}"><i class="bi bi-chevron-right"></i> Bulk Sourcing Guide: India to Thailand</a></li>
+                        <li><a href="{{ route('blog_trusted_inorganic_phosphate_manufacturer_exporter') }}"><i class="bi bi-chevron-right"></i> Chemical Exporter to North America</a></li>
+                        <li><a href="{{ route('blog_trusted_inorganic_phosphate_manufacturer_exporter_south_america') }}"><i class="bi bi-chevron-right"></i> Chemical Exporter to South America</a></li>
                     </ul>
                 </div>
             </div>

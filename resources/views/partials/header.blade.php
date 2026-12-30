@@ -1,5 +1,10 @@
 @php
     $menuCatalog = \App\Models\Product::getMenuCatalog();
+    try {
+        $navLocations = \App\Models\Location::active()->ordered()->get();
+    } catch (\Throwable $e) {
+        $navLocations = collect();
+    }
 @endphp
 <!-- Sticky Header & Navigation -->
 <header class="src-header sticky-top">
@@ -42,8 +47,14 @@
                             <li><a href="{{ route('about') }}" class="dropdown-item">About S R Chemicals</a></li>
                             <li><hr class="dropdown-divider my-1"></li>
                             <li class="dropdown-header small text-uppercase text-muted fw-bold px-3 py-1">Global Locations</li>
-                            <li><a href="{{ route('chemical_exporter_supplier_vietnam') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>Vietnam Export Division</a></li>
-                            <li><a href="{{ route('chemical_exporter_supplier_thailand') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>Thailand Export Division</a></li>
+                            @forelse($navLocations as $navLoc)
+                                <li><a href="{{ $navLoc->resolved_url }}" class="dropdown-item"><i class="bi {{ $navLoc->badge_icon ?: 'bi-globe2' }} me-2 text-primary"></i>{{ $navLoc->name }} Export Division</a></li>
+                            @empty
+                                <li><a href="{{ route('chemical_exporter_supplier_vietnam') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>Vietnam Export Division</a></li>
+                                <li><a href="{{ route('chemical_exporter_supplier_thailand') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>Thailand Export Division</a></li>
+                                <li><a href="{{ route('chemical_exporter_supplier_north_america') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>North America Export Division</a></li>
+                                <li><a href="{{ route('chemical_exporter_supplier_south_america') }}" class="dropdown-item"><i class="bi bi-globe2 me-2 text-primary"></i>South America Export Division</a></li>
+                            @endforelse
                         </ul>
                     </li>
 
@@ -102,8 +113,14 @@
                 <div class="collapse ps-3" id="mobileAboutSub">
                     <ul class="list-unstyled py-2">
                         <li class="py-1"><a href="{{ route('about') }}" class="text-muted text-decoration-none">About</a></li>
-                        <li class="py-1"><a href="{{ route('chemical_exporter_supplier_vietnam') }}" class="text-muted text-decoration-none">Vietnam Location</a></li>
-                        <li class="py-1"><a href="{{ route('chemical_exporter_supplier_thailand') }}" class="text-muted text-decoration-none">Thailand Location</a></li>
+                        @forelse($navLocations as $navLoc)
+                            <li class="py-1"><a href="{{ $navLoc->resolved_url }}" class="text-muted text-decoration-none">{{ $navLoc->name }} Location</a></li>
+                        @empty
+                            <li class="py-1"><a href="{{ route('chemical_exporter_supplier_vietnam') }}" class="text-muted text-decoration-none">Vietnam Location</a></li>
+                            <li class="py-1"><a href="{{ route('chemical_exporter_supplier_thailand') }}" class="text-muted text-decoration-none">Thailand Location</a></li>
+                            <li class="py-1"><a href="{{ route('chemical_exporter_supplier_north_america') }}" class="text-muted text-decoration-none">North America Location</a></li>
+                            <li class="py-1"><a href="{{ route('chemical_exporter_supplier_south_america') }}" class="text-muted text-decoration-none">South America Location</a></li>
+                        @endforelse
                     </ul>
                 </div>
             </li>

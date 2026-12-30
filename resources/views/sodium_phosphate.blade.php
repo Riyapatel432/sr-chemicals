@@ -7,16 +7,17 @@
     <meta name="keywords" content="{{ $product->meta_keywords }}">
     @endif
     <meta name="robots" content="index, follow">
-    @if(!empty($product->canonical_url))
-    <link rel="canonical" href="{{ $product->canonical_url }}">
-    @endif
     <meta property="og:title" content="{{ $product->og_title ?: $product->meta_title ?: 'Sodium Phosphate Chemicals Bulk Manufacturer | SR Chems' }}">
     <meta property="og:description" content="{{ $product->og_description ?: $product->meta_description ?: 'Explore our complete line of commercial Sodium Phosphate variations. Engineered for food preservation, water treatment, and industrial manufacturing emulsification.' }}">
-    <meta property="og:url" content="{{ $product->og_url ?: 'https://www.srchems.com/sodium-phosphate' }}">
+    <meta property="og:url" content="{{ $product->og_url ?: 'https://srchems.com/sodium-phosphate' }}">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="{{ $product->og_image ?: 'https://www.srchems.com/assets/images/logo/logo.1.jpg' }}">
+    <meta property="og:image" content="{{ $product->og_image ?: 'https://srchems.com/assets/images/logo/logo.1.jpg' }}">
     @if(!empty($product->schema_markup))
-    <script type="application/ld+json">{!! $product->schema_markup !!}</script>
+        @if(\Illuminate\Support\Str::contains($product->schema_markup, '<script'))
+            {!! $product->schema_markup !!}
+        @else
+            <script type="application/ld+json">{!! $product->schema_markup !!}</script>
+        @endif
     @endif
 @endsection
 

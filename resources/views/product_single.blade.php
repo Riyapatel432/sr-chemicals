@@ -12,7 +12,7 @@
     <meta property="og:url" content="{{ $product->og_url ?: ($product->canonical_url ?: url('/' . $product->slug)) }}">
     <meta property="og:type" content="website">
     @php
-        $ogImgUrl = 'https://www.srchems.com/assets/images/logo/logo.1.jpg';
+        $ogImgUrl = 'https://srchems.com/assets/images/logo/logo.1.jpg';
         if (!empty($product->og_image)) {
             $ogImgUrl = \Illuminate\Support\Str::startsWith($product->og_image, ['http://', 'https://']) ? $product->og_image : asset($product->og_image);
         }

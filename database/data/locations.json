@@ -1,0 +1,1237 @@
+[
+    {
+        "name": "Vietnam",
+        "slug": "chemical-exporter-supplier-vietnam",
+        "badge_text": "Global Export Division",
+        "badge_icon": "bi-globe-asia-australia",
+        "title": "Bulk Chemical Export & Supply to Vietnam",
+        "description": "S R Chemicals operates dedicated export corridors supplying high-purity inorganic phosphate salts direct from our Panoli, Gujarat plant to major industrial regions in Vietnam. We cater to industrial processing, water treatment, and textile dyeing hubs across Ho Chi Minh City (Binh Duong, Dong Nai), Hai Phong, and Da Nang with custom moisture-proof packaging and fast port transit.",
+        "hubs": [
+            "Ho Chi Minh City",
+            "Hai Phong",
+            "Da Nang"
+        ],
+        "button_label": "Explore Our Vietnam Export Services",
+        "page_url": "/chemical-exporter-supplier-vietnam",
+        "image": "assets/images/blog/vietnam-procurement-logistics.jpg",
+        "sort_order": 1,
+        "is_active": true,
+        "hero_badge": "Dedicated International Trade Corridor",
+        "hero_title": "Chemical Supplier & Exporter to Vietnam",
+        "hero_subtitle": "Supplying pure grade and technical grade inorganic phosphate salts directly from Panoli GIDC, Gujarat to Ho Chi Minh City, Hai Phong, and Da Nang.",
+        "hero_bg_image": "assets/images/blog/vietnam-procurement-logistics.jpg",
+        "hero_card_label": "Direct Port Sailings",
+        "hero_card_title": "Nhava Sheva (JNPT) & Mundra",
+        "hero_card_subtitle": "Cai Mep • Hai Phong • Da Nang",
+        "breadcrumb_label": "Vietnam Export Services",
+        "show_locations_breadcrumb": false,
+        "banner_image": "assets/images/banners/1.jpg",
+        "banner_alt": "Inorganic Phosphate Salt Export from S R Chemicals India to Vietnam",
+        "meta_factory": "Factory: Panoli GIDC, Gujarat (India)",
+        "meta_sailings": "Direct Sailings: Nhava Sheva & Mundra",
+        "meta_corridor": "Global Export Corridor",
+        "intro_heading": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to Vietnam",
+        "intro_paragraphs": [
+            "Welcome to <strong>S R Chemicals</strong>, a premier Indian chemical manufacturer and global exporter specializing in high-purity Inorganic Phosphate Salts. Operating from <strong>Panoli, Gujarat</strong>—the heart of India's industrial chemical belt—we supply pure grade and technical pure grade sodium, potassium, and ammonium phosphate compounds to industrial buyers, blenders, and distributors across Vietnam.",
+            "Whether your facilities are located in the southern industrial hubs around <strong>Ho Chi Minh City (Binh Duong, Dong Nai)</strong>, key northern port corridors like <strong>Hai Phong and Hanoi</strong>, or central processing zones in <strong>Da Nang</strong>, we deliver factory-direct pricing, consistent high-purity quality, and dependable maritime shipping logistics."
+        ],
+        "port_badges": [
+            {
+                "label": "Cai Mep / Ho Chi Minh",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Hai Phong Port",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Da Nang Port",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Binh Duong & Dong Nai",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            },
+            {
+                "label": "Hanoi Industrial Belt",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            }
+        ],
+        "industries_heading": "Strategic Industries We Serve in Vietnam",
+        "industries_subtitle": "Vietnam’s rapid industrial growth and export-driven economy require stable, high-specification raw materials. Our export catalog is tailored to support key Vietnamese industries:",
+        "industries": [
+            {
+                "title": "1. Industrial Processing, Formulations & Speciality Chemicals",
+                "description": "Vietnam's manufacturing and chemical blending sector demands strict chemical purity and active assay compliance.",
+                "bullets": [
+                    "<strong>High-Purity Moisture &amp; Texture Control:</strong> Pure grade <a href=\"/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and Sodium Tripolyphosphate (STPP) for specialized industrial formulations, viscosity control, and processing stability.",
+                    "<strong>Precision Buffering Solutions:</strong> Pure grade <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a> and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for accurate pH regulation, reaction buffering, and process control."
+                ],
+                "chips": [
+                    {
+                        "label": "DKP Pure",
+                        "url": "/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and Sodium Tripolyphosphate (STPP) for specialized industrial formulations, viscosity control, and processing stability.</li>\n                                    <li><strong>Precision Buffering Solutions:</strong> Pure grade <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a> and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for accurate pH regulation, reaction buffering, and process control.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/di-potassium-phosphate"
+                    },
+                    {
+                        "label": "MSP Anhydrous",
+                        "url": "/mono-sodium-phosphate-anhydrous-sr"
+                    },
+                    {
+                        "label": "DSP Anhydrous",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            },
+            {
+                "title": "2. Textile Processing, Garment & Dyeing Units",
+                "description": "Vietnam is a global textile manufacturing powerhouse. Raw fabric processing relies on precise auxiliaries.",
+                "bullets": [
+                    "<strong>Sequestration &amp; Level Dyeing:</strong> High-purity <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP)</a> to deactivate metal ions in process water, preventing color streaking and dullness."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP 68% Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP)</a> to deactivate metal ions in process water, preventing color streaking and dullness.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    }
+                ]
+            },
+            {
+                "title": "3. Industrial Water Treatment & Power Plants",
+                "description": "Supporting wastewater management and boiler maintenance across Vietnam’s expanding industrial zones (IZs).",
+                "bullets": [
+                    "<strong>Scale &amp; Corrosion Inhibition:</strong> Pure grade inorganic polyphosphates engineered to sequester hard calcium and magnesium ions in industrial boiler systems."
+                ],
+                "chips": [
+                    {
+                        "label": "TSPP",
+                        "url": "/tetra-sodium-pyro-phosphate"
+                    },
+                    {
+                        "label": "SAPP",
+                        "url": "/sodium-acid-pyrophosphate"
+                    }
+                ]
+            },
+            {
+                "title": "4. Metal Finishing & Electronics Manufacturing",
+                "description": "Serving Vietnam’s growing electronics assembly, steel fabrication, and hardware sectors.",
+                "bullets": [
+                    "<strong>Degreasing &amp; Conversion Coating:</strong> <a href=\"/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP)</a> for heavy-duty metal degreasing and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for iron phosphating rust-prevention baths."
+                ],
+                "chips": [
+                    {
+                        "label": "TSP Anhydrous",
+                        "url": "/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP)</a> for heavy-duty metal degreasing and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for iron phosphating rust-prevention baths.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/trisodium-phosphate-anhydrous"
+                    },
+                    {
+                        "label": "TSP Crystals",
+                        "url": "/tri-sodium-phosphate-crystals"
+                    },
+                    {
+                        "label": "DSP Pure",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            }
+        ],
+        "portfolio_heading": "Export Product Portfolio for the Vietnamese Market",
+        "portfolio_subtitle": "High-specification inorganic phosphate compounds available for containerized maritime shipments to Vietnam:",
+        "portfolio_col_grade": "Available Export Grades",
+        "portfolio_col_app": "Primary Application in Vietnam",
+        "portfolio_rows": [
+            {
+                "name": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate",
+                "formula": "(NaPO3)6",
+                "grades": "Pure Technical / High P2O5",
+                "badge_color": "primary",
+                "application": "Textile Dyeing, Water Conditioning, Industrial Cleaning"
+            },
+            {
+                "name": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous",
+                "formula": "Na3PO4",
+                "grades": "Anhydrous Pure / Crystalline Pure",
+                "badge_color": "success",
+                "application": "Metal Surface Treatment, Degreasing, Cleaners"
+            },
+            {
+                "name": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr",
+                "formula": "NaH2PO4",
+                "grades": "Pure Grade / Technical / Anhydrous",
+                "badge_color": "info",
+                "application": "Industrial Buffers, Chemical Synthesis, Water Conditioning"
+            },
+            {
+                "name": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr",
+                "formula": "Na2HPO4",
+                "grades": "Pure Grade / Industrial Pure",
+                "badge_color": "warning",
+                "application": "Metal Phosphating, Chemical Buffering, Emulsifiers"
+            },
+            {
+                "name": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate",
+                "formula": "K2HPO4",
+                "grades": "Pure Grade / Technical Buffer",
+                "badge_color": "danger",
+                "application": "Industrial Processing, Fermentation, Specialty Buffers"
+            }
+        ],
+        "usps_heading": "Why Vietnamese Importers Partner with S R Chemicals",
+        "usps_subtitle": "End-to-end manufacturing integrity, moisture-barrier packaging engineered for tropical transit, and dependable port logistics:",
+        "usps": [
+            {
+                "title": "📦 1. Tropical Monsoon Moisture-Proof Packaging",
+                "description": "To withstand high humidity and transit conditions across Vietnam's tropical climate, our export packaging follows strict moisture-barrier standards:",
+                "bullets": [
+                    "Outer heavy-duty 25 kg / 50 kg HDPE woven sacks.",
+                    "Internal 80–100 micron sealed LDPE liners to prevent air contact and caking.",
+                    "Customized 1000 kg Jumbo / FIBC bag options for large-scale automation."
+                ]
+            },
+            {
+                "title": "🚢 2. Fast Shipping Lines from India to Major Vietnamese Ports",
+                "description": "Direct sea freight connectivity ensures fast turnaround and dependable delivery timelines:",
+                "bullets": [
+                    "<strong>Strategic Port Access:</strong> Proximity to Nhava Sheva (JNPT) and Mundra ports ensures frequent container sailings and short transit times to Cai Mep / Ho Chi Minh Port, Hai Phong Port, and Da Nang Port.",
+                    "<strong>Complete Customs Clearance Documentation:</strong> Full export documentation provided with every order, including Certificate of Analysis (COA), Safety Data Sheet (SDS/MSDS), Certificate of Origin, and Packing Lists."
+                ]
+            },
+            {
+                "title": "🔬 3. Quality Assurance & Traceability",
+                "description": "Stringent manufacturing protocols and analytical testing backing every exported batch:",
+                "bullets": [
+                    "Every export batch is processed in accordance with ISO quality benchmarks.",
+                    "Our testing laboratory guarantees strict control over active assays (P2O5), solubility rates, and trace heavy metal limits (Pb, As, F) to satisfy Vietnamese regulatory standards.",
+                    "Batch-wise traceability and verified analytical certificates for all shipments."
+                ]
+            }
+        ],
+        "cta_heading": "Request an Export Quote for Vietnam",
+        "cta_description": "Looking for a trusted Indian phosphate manufacturer to secure your raw material supply chain in Vietnam? Contact our export desk today for technical specification sheets, free sample batches, and competitive CIF / FOB price quotes.",
+        "cta_phone": "+91 9913645555",
+        "cta_phone_url": "tel:+919913645555",
+        "cta_email": "info@srchems.com",
+        "cta_address": "GIDC Industrial Estate, Panoli, District Bharuch, Gujarat, India.",
+        "cta_hours": "",
+        "cta_button_label": "Send Export Inquiry",
+        "cta_button_url": "/contact-us",
+        "tags": [
+            {
+                "label": "SHMP Vietnam",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "DKP Exporter",
+                "url": "/di-potassium-phosphate"
+            },
+            {
+                "label": "TSP Supplier",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "MSP Pure Grade",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "All Products",
+                "url": "/our-products"
+            },
+            {
+                "label": "About S R Chemicals",
+                "url": "/about"
+            }
+        ],
+        "sidebar_desk_title": "Vietnam Export Desk",
+        "sidebar_phone": "+91 9913645555",
+        "sidebar_email": "info@srchems.com",
+        "sidebar_location": "Panoli GIDC, Bharuch, Gujarat, India",
+        "sidebar_hubs_title": "Major Vietnamese Hubs Served",
+        "sidebar_hubs": [
+            {
+                "icon": "bi-water",
+                "title": "Ho Chi Minh / Cai Mep",
+                "description": "Serving southern manufacturing belts across Binh Duong &amp; Dong Nai."
+            },
+            {
+                "icon": "bi-water",
+                "title": "Hai Phong Port",
+                "description": "Direct maritime gateway for northern Vietnam &amp; Hanoi industrial corridors."
+            },
+            {
+                "icon": "bi-water",
+                "title": "Da Nang Port",
+                "description": "Central industrial and processing zones logistics access."
+            }
+        ],
+        "sidebar_products": [
+            {
+                "label": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate"
+            }
+        ],
+        "sidebar_about_text": "Premier Indian manufacturer & bulk exporter of high-purity inorganic phosphate salts. Operating from GIDC Panoli, Gujarat, delivering factory-direct chemical quality to Vietnam.",
+        "related_subheading": "International Trade Portfolio",
+        "related_heading": "Explore Phosphate Compounds for Export",
+        "related_subtitle": "Browse pure grade inorganic salts available for bulk international orders.",
+        "meta_title": "Chemical Supplier & Exporter to Vietnam | S R Chemicals India",
+        "meta_description": "Premier Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to Vietnam. Serving industrial processing, water treatment, & textile manufacturing in Ho Chi Minh City, Hai Phong, & Da Nang.",
+        "meta_keywords": "Inorganic phosphate exporter to Vietnam, Phosphate salt supplier Ho Chi Minh City, Sodium Hexametaphosphate supplier Vietnam, Bulk chemical importer Hai Phong, High purity pure grade phosphates export India",
+        "canonical_url": "https://srchems.com/chemical-exporter-supplier-vietnam",
+        "og_title": "Chemical Supplier & Exporter to Vietnam | S R Chemicals India",
+        "og_description": "Premier Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to Vietnam. Serving industrial processing, water treatment, & textile manufacturing in Ho Chi Minh City, Hai Phong, & Da Nang.",
+        "og_url": "https://srchems.com/chemical-exporter-supplier-vietnam",
+        "og_image": "assets/images/logo/logo.1.jpg",
+        "schema_markup": null
+    },
+    {
+        "name": "Thailand",
+        "slug": "srchems-chemical-exporter-supplier-thailand",
+        "badge_text": "Eastern Seaboard Trade Corridor",
+        "badge_icon": "bi-globe-asia-australia",
+        "title": "Bulk Chemical Export & Supply to Thailand",
+        "description": "Supplying certified pure-grade sodium, potassium, and ammonium phosphate salts directly from Panoli GIDC to Thailand’s Eastern Economic Corridor. We serve water treatment, metal surface finishing, and automotive manufacturing hubs through Port of Laem Chabang and Bangkok Port (Klong Toey).",
+        "hubs": [
+            "Port of Laem Chabang",
+            "Bangkok Port",
+            "Rayong & Chonburi"
+        ],
+        "button_label": "Explore Our Thailand Export Services",
+        "page_url": "/srchems-chemical-exporter-supplier-thailand",
+        "image": "assets/images/blog/thailand-bulk-sourcing-port.jpg",
+        "sort_order": 2,
+        "is_active": true,
+        "hero_badge": "Eastern Seaboard Trade Corridor",
+        "hero_title": "SR Chems Chemical Supplier & Exporter to Thailand",
+        "hero_subtitle": "Exporting certified pure-grade phosphate salts to the Port of Laem Chabang, Bangkok Port (Klong Toey), and the Eastern Economic Corridor (EEC).",
+        "hero_bg_image": "assets/images/blog/thailand-bulk-sourcing-port.jpg",
+        "hero_card_label": "Direct Maritime Lines",
+        "hero_card_title": "Nhava Sheva & Mundra",
+        "hero_card_subtitle": "Laem Chabang • Bangkok • Rayong",
+        "breadcrumb_label": "Thailand Export Services",
+        "show_locations_breadcrumb": true,
+        "banner_image": "assets/images/banners/1.jpg",
+        "banner_alt": "SR Chems Inorganic Phosphate Salt Export from India to Thailand",
+        "meta_factory": "Factory: Panoli GIDC, Gujarat (India)",
+        "meta_sailings": "Direct Maritime Lines: Nhava Sheva & Mundra",
+        "meta_corridor": "Global Export Corridor",
+        "intro_heading": "Reliable Inorganic Phosphate Manufacturer & Bulk Exporter to Thailand",
+        "intro_paragraphs": [
+            "Welcome to <strong>S R Chemicals (SR Chems)</strong>, a premier Indian chemical manufacturer and global exporter specializing in high-purity Inorganic Phosphate Salts. Based in <strong>Panoli, Gujarat</strong>—India's chemical manufacturing hub—we deliver SR Chems and technical pure grade sodium, potassium, and ammonium phosphates to industrial buyers, blenders, and distributors across Thailand.",
+            "Whether you operate in the Eastern Seaboard industrial estates of <strong>Chonburi and Rayong</strong>, or manage industrial processing facilities in <strong>Greater Bangkok</strong>, we provide reliable bulk supply, international quality compliance, and competitive factory-direct pricing."
+        ],
+        "port_badges": [
+            {
+                "label": "Port of Laem Chabang",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Bangkok Port (Klong Toey)",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Rayong Industrial Hub",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            },
+            {
+                "label": "Chonburi Eastern Seaboard",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            },
+            {
+                "label": "Greater Bangkok Belt",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            }
+        ],
+        "industries_heading": "Key Industries We Serve in Thailand",
+        "industries_subtitle": "Thailand's thriving industrial sector relies on consistent, high-specification chemical raw materials. Our export portfolio supports key Thai manufacturing sectors:",
+        "industries": [
+            {
+                "title": "1. Industrial Processing, Formulations & Speciality Chemicals",
+                "description": "Thailand's manufacturing and chemical blending sector demands strict chemical purity and active assay compliance:",
+                "bullets": [
+                    "<strong>High-Purity Moisture &amp; Texture Control:</strong> SR Chems <a href=\"/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and Sodium Tripolyphosphate (STPP) for specialized industrial formulations, viscosity control, and processing stability.",
+                    "<strong>Precision Buffering Solutions:</strong> SR Chems <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a> and <a href=\"/sodium-acid-pyrophosphate\" class=\"text-primary fw-semibold\">Sodium Acid Pyrophosphate (SAPP)</a> for accurate pH regulation, reaction buffering, and process control."
+                ],
+                "chips": [
+                    {
+                        "label": "DKP SR Chems",
+                        "url": "/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and Sodium Tripolyphosphate (STPP) for specialized industrial formulations, viscosity control, and processing stability.</li>\n                                    <li><strong>Precision Buffering Solutions:</strong> SR Chems <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a> and <a href=\"/sodium-acid-pyrophosphate\" class=\"text-primary fw-semibold\">Sodium Acid Pyrophosphate (SAPP)</a> for accurate pH regulation, reaction buffering, and process control.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/di-potassium-phosphate"
+                    },
+                    {
+                        "label": "MSP Anhydrous",
+                        "url": "/mono-sodium-phosphate-anhydrous-sr"
+                    },
+                    {
+                        "label": "SAPP Pure",
+                        "url": "/sodium-acid-pyrophosphate"
+                    }
+                ]
+            },
+            {
+                "title": "2. Water Treatment & Municipal Infrastructure",
+                "description": "Supporting industrial wastewater management and cooling systems across Thailand's heavy industrial zones:",
+                "bullets": [
+                    "<strong>Boiler &amp; Cooling Tower Scale Control:</strong> High-solubility <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP)</a> for sequestering calcium and magnesium hard ions.",
+                    "<strong>Corrosion Inhibition:</strong> Inorganic polyphosphates engineered for high-temperature thermal stability."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP 68% Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP)</a> for sequestering calcium and magnesium hard ions.</li>\n                                    <li><strong>Corrosion Inhibition:</strong> Inorganic polyphosphates engineered for high-temperature thermal stability.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    },
+                    {
+                        "label": "TSPP Industrial",
+                        "url": "/tetra-sodium-pyro-phosphate"
+                    }
+                ]
+            },
+            {
+                "title": "3. Metal Surface Treatment & Automotive Manufacturing",
+                "description": "Serving the \"Detroit of Asia\"—Thailand's automotive assembly, steel fabrication, and electroplating plants:",
+                "bullets": [
+                    "<strong>Metal Degreasing &amp; Cleaning:</strong> Heavy-duty <a href=\"/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a>.",
+                    "<strong>Iron Phosphating:</strong> <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for rust prevention and conversion coating prep."
+                ],
+                "chips": [
+                    {
+                        "label": "TSP Anhydrous",
+                        "url": "/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a>.</li>\n                                    <li><strong>Iron Phosphating:</strong> <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for rust prevention and conversion coating prep.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured Compounds:</span>\n                                    <a href=\"/trisodium-phosphate-anhydrous"
+                    },
+                    {
+                        "label": "TSP Crystals",
+                        "url": "/tri-sodium-phosphate-crystals"
+                    },
+                    {
+                        "label": "DSP SR Chems",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            }
+        ],
+        "portfolio_heading": "Our Product Portfolio for the Thai Market",
+        "portfolio_subtitle": "High-specification inorganic phosphate compounds available for containerized maritime shipments to Thailand:",
+        "portfolio_col_grade": "Key Export Grades",
+        "portfolio_col_app": "Primary Application in Thailand",
+        "portfolio_rows": [
+            {
+                "name": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate",
+                "formula": "(NaPO3)6",
+                "grades": "Pure Technical / High P2O5",
+                "badge_color": "primary",
+                "application": "Water Treatment, Textile Dyeing, Detergents"
+            },
+            {
+                "name": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous",
+                "formula": "Na3PO4",
+                "grades": "Anhydrous SR Chems &amp; Crystalline SR Chems",
+                "badge_color": "success",
+                "application": "Metal Surface Cleaning, Degreasing, Cleaners"
+            },
+            {
+                "name": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr",
+                "formula": "NaH2PO4",
+                "grades": "SR Chems / Technical / Anhydrous",
+                "badge_color": "info",
+                "application": "Industrial Buffers, Reaction Control, Water Conditioning"
+            },
+            {
+                "name": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr",
+                "formula": "Na2HPO4",
+                "grades": "SR Chems / Industrial",
+                "badge_color": "warning",
+                "application": "Metal Phosphating, Chemical Buffering, Emulsifiers"
+            },
+            {
+                "name": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate",
+                "formula": "K2HPO4",
+                "grades": "SR Chems / Technical Buffer",
+                "badge_color": "danger",
+                "application": "Industrial Processing, Buffering, Specialty Formulations"
+            }
+        ],
+        "usps_heading": "Why Thai Importers Partner with S R Chemicals",
+        "usps_subtitle": "End-to-end manufacturing integrity, moisture-barrier packaging engineered for tropical transit, and dependable port logistics:",
+        "usps": [
+            {
+                "title": "📦 1. Export-Grade Moisture-Proof Packaging",
+                "description": "Thailand’s tropical monsoon climate requires robust packaging to prevent chemical caking and degradation during transit:",
+                "bullets": [
+                    "Heavy-duty 25 kg / 50 kg HDPE outer woven bags.",
+                    "Sealed 80–100 micron LDPE inner liners to block humidity and avoid moisture pickup.",
+                    "Customized Jumbo / FIBC bag options available for automated plant hoppers."
+                ]
+            },
+            {
+                "title": "🚢 2. Seamless Logistics from India to Thai Ports",
+                "description": "Fast shipping connectivity ensuring swift delivery from factory to Thai industrial hubs:",
+                "bullets": [
+                    "<strong>Strategic Factory Location:</strong> Proximity to major Western Indian container ports (Nhava Sheva / Mundra) offers short transit times to Port of Laem Chabang and Bangkok Port (Klong Toey).",
+                    "<strong>Full Export Documentation:</strong> Every shipment includes comprehensive Certificate of Analysis (COA), Safety Data Sheet (SDS / MSDS), Certificate of Origin, and Packing Lists."
+                ]
+            },
+            {
+                "title": "🔬 3. International Quality Compliance",
+                "description": "Stringent testing and verification at our on-site testing facility:",
+                "bullets": [
+                    "Our manufacturing protocols adhere to rigorous international testing standards.",
+                    "Ensuring trace heavy metal limits (Pb, As, F) and active assays (P2O5) strictly comply with international quality benchmarks and raw material import regulations in Thailand.",
+                    "Batch-level testing and certified COA accompany every container."
+                ]
+            }
+        ],
+        "cta_heading": "Request an Export Quote for Thailand",
+        "cta_description": "Expand your chemical supply chain with an established Indian phosphate manufacturer. Contact our export sales team today for product specifications, free sample requests, and competitive CIF Laem Chabang / FOB pricing.",
+        "cta_phone": "+91 9913645555",
+        "cta_phone_url": "tel:+919913645555",
+        "cta_email": "info@srchems.com",
+        "cta_address": "GIDC Industrial Estate, Panoli, District Bharuch, Gujarat, India.",
+        "cta_hours": "",
+        "cta_button_label": "Send Export Inquiry",
+        "cta_button_url": "/contact-us",
+        "tags": [
+            {
+                "label": "SHMP Thailand",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "DKP Exporter",
+                "url": "/di-potassium-phosphate"
+            },
+            {
+                "label": "TSP Supplier Bangkok",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "MSP SR Chems",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "All Products",
+                "url": "/our-products"
+            },
+            {
+                "label": "About S R Chemicals",
+                "url": "/about"
+            }
+        ],
+        "sidebar_desk_title": "Thailand Export Desk",
+        "sidebar_phone": "+91 9913645555",
+        "sidebar_email": "info@srchems.com",
+        "sidebar_location": "Panoli GIDC, Bharuch, Gujarat, India",
+        "sidebar_hubs_title": "Major Thai Hubs Served",
+        "sidebar_hubs": [
+            {
+                "icon": "bi-water",
+                "title": "Port of Laem Chabang",
+                "description": "Thailand's premier deep-sea port serving Chonburi &amp; Rayong industrial zones."
+            },
+            {
+                "icon": "bi-water",
+                "title": "Bangkok Port (Klong Toey)",
+                "description": "Direct riverine gateway serving central Thailand &amp; Greater Bangkok processing plants."
+            },
+            {
+                "icon": "bi-buildings",
+                "title": "Rayong & Chonburi",
+                "description": "Eastern Economic Corridor (EEC) automotive, petrochemical &amp; processing parks."
+            }
+        ],
+        "sidebar_products": [
+            {
+                "label": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate"
+            }
+        ],
+        "sidebar_about_text": "Premier Indian manufacturer & bulk exporter of high-purity inorganic phosphate salts. Operating from GIDC Panoli, Gujarat, delivering factory-direct chemical quality to Thailand.",
+        "related_subheading": "International Trade Portfolio",
+        "related_heading": "Explore Phosphate Compounds for Export",
+        "related_subtitle": "Browse SR Chems inorganic salts available for bulk international orders.",
+        "meta_title": "SR Chems Chemical Supplier & Exporter to Thailand | S R Chemicals",
+        "meta_description": "Premier Indian manufacturer & bulk exporter of SR Chems inorganic phosphate salts to Thailand. Serving industrial processing, water treatment, & manufacturing in Bangkok, Rayong, & Chonburi.",
+        "meta_keywords": "SR Chems phosphate exporter Thailand, Phosphate salt supplier Bangkok, Sodium Hexametaphosphate supplier Thailand, SR Chems DKP MSP supplier Thailand, Bulk industrial chemical importer Thailand",
+        "canonical_url": "https://srchems.com/srchems-chemical-exporter-supplier-thailand",
+        "og_title": "SR Chems Chemical Supplier & Exporter to Thailand | S R Chemicals",
+        "og_description": "Premier Indian manufacturer & bulk exporter of SR Chems inorganic phosphate salts to Thailand. Serving industrial processing, water treatment, & manufacturing in Bangkok, Rayong, & Chonburi.",
+        "og_url": "https://srchems.com/srchems-chemical-exporter-supplier-thailand",
+        "og_image": "assets/images/logo/logo.1.jpg",
+        "schema_markup": "<script type=\"application/ld+json\">\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://srchems.com/srchems-chemical-exporter-supplier-thailand#webpage\",\n      \"url\": \"https://srchems.com/srchems-chemical-exporter-supplier-thailand\",\n      \"name\": \"SR Chems Chemical Supplier & Exporter to Thailand | S R Chemicals\",\n      \"description\": \"Premier Indian manufacturer & bulk exporter of SR Chems inorganic phosphate salts to Thailand. Serving Bangkok, Rayong, and Chonburi industrial zones.\",\n      \"breadcrumb\": {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Home\",\n            \"item\": \"https://srchems.com/\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Locations\",\n            \"item\": \"https://srchems.com/#locations\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"name\": \"Thailand Export Services\",\n            \"item\": \"https://srchems.com/srchems-chemical-exporter-supplier-thailand\"\n          }\n        ]\n      }\n    }\n    </script>"
+    },
+    {
+        "name": "North America",
+        "slug": "chemical-exporter-supplier-north-america",
+        "badge_text": "Transatlantic & Pacific Corridor",
+        "badge_icon": "bi-globe-americas",
+        "title": "Bulk Chemical Export & Supply to North America",
+        "description": "Delivering high-purity inorganic phosphate salts across the United States, Canada, and Mexico for oil & gas drilling fluids, boiler water treatment, and metal finishing. Transoceanic moisture-proof packaging with scheduled sailings to Houston, Savannah, LA/Long Beach, Vancouver, Manzanillo, and Veracruz.",
+        "hubs": [
+            "Port of Houston",
+            "Vancouver",
+            "Manzanillo & Veracruz"
+        ],
+        "button_label": "Explore North America Export Services",
+        "page_url": "/chemical-exporter-supplier-north-america",
+        "image": "assets/images/blog/north-america-phosphate-export.jpg",
+        "sort_order": 3,
+        "is_active": true,
+        "hero_badge": "Transatlantic & Pacific Trade Corridor",
+        "hero_title": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to North America",
+        "hero_subtitle": "Supplying pure grade and technical grade inorganic phosphate salts directly from Panoli GIDC, Gujarat to the United States, Canada, and Mexico.",
+        "hero_bg_image": "assets/images/blog/north-america-phosphate-export.jpg",
+        "hero_card_label": "Direct Maritime Lines",
+        "hero_card_title": "Nhava Sheva & Mundra",
+        "hero_card_subtitle": "Houston • Vancouver • Manzanillo",
+        "breadcrumb_label": "North America Export Services",
+        "show_locations_breadcrumb": true,
+        "banner_image": "assets/images/blog/north-america-phosphate-export.jpg",
+        "banner_alt": "Inorganic Phosphate Salt Export from India to North America",
+        "meta_factory": "Factory: Panoli GIDC, Gujarat (India)",
+        "meta_sailings": "Direct Maritime Lines: Nhava Sheva & Mundra",
+        "meta_corridor": "Global Export Corridor",
+        "intro_heading": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to North America",
+        "intro_paragraphs": [
+            "Welcome to <strong>S R Chemicals</strong>, a premier Indian chemical manufacturer and global exporter specializing in high-purity <strong>Inorganic Phosphate Salts</strong>. Operating from <strong>GIDC Panoli, Gujarat</strong>—the heart of India's chemical manufacturing belt—we supply pure grade and technical pure grade sodium, potassium, and ammonium phosphate compounds to industrial buyers, chemical blenders, and bulk distributors across the <strong>United States, Canada, and Mexico</strong>.",
+            "Whether your operations are centered along the <strong>U.S. Gulf Coast (Houston, Louisiana)</strong>, the industrial manufacturing belt of the <strong>Midwest and Ontario</strong>, or key cross-border manufacturing hubs in <strong>Monterrey and Central Mexico</strong>, we deliver factory-direct pricing, consistent analytical purity, and dependable containerized ocean logistics."
+        ],
+        "port_badges": [
+            {
+                "label": "Port of Houston",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "LA / Long Beach & Savannah",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Port of Vancouver",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Manzanillo & Veracruz",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            },
+            {
+                "label": "U.S., Canada & Mexico",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            }
+        ],
+        "industries_heading": "Strategic Industries We Serve in North America",
+        "industries_subtitle": "North America’s advanced industrial and energy sectors demand strict batch-to-batch consistency and verified chemical specifications. Our export portfolio supports core North American industries:",
+        "industries": [
+            {
+                "title": "1. Oil & Gas Drilling Fluids & Petrochemicals",
+                "description": "Serving energy exploration and oilfield service companies across Texas, Oklahoma, and Alberta:",
+                "bullets": [
+                    "<strong>Drilling Mud Thinners &amp; Dispersants:</strong> High-purity <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP 68% Pure)</a>, <a href=\"/sodium-acid-pyrophosphate\" class=\"text-primary fw-semibold\">Sodium Acid Pyrophosphate (SAPP)</a>, and <a href=\"/tetra-sodium-pyro-phosphate\" class=\"text-primary fw-semibold\">Tetrasodium Pyrophosphate (TSPP)</a> reduce slurry viscosity, control gel strength, and disperse clay solids in water-based drilling fluids."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP 68% Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP 68% Pure)</a>, <a href=\"/sodium-acid-pyrophosphate\" class=\"text-primary fw-semibold\">Sodium Acid Pyrophosphate (SAPP)</a>, and <a href=\"/tetra-sodium-pyro-phosphate\" class=\"text-primary fw-semibold\">Tetrasodium Pyrophosphate (TSPP)</a> reduce slurry viscosity, control gel strength, and disperse clay solids in water-based drilling fluids.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    },
+                    {
+                        "label": "SAPP Pure",
+                        "url": "/sodium-acid-pyrophosphate"
+                    },
+                    {
+                        "label": "TSPP Industrial",
+                        "url": "/tetra-sodium-pyro-phosphate"
+                    }
+                ]
+            },
+            {
+                "title": "2. Industrial Water Treatment & Power Generation",
+                "description": "Supporting commercial HVAC, municipal facilities, and high-pressure boiler systems across North America:",
+                "bullets": [
+                    "<strong>Scale &amp; Corrosion Inhibition:</strong> Pure grade inorganic polyphosphates (<a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a>, <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">MSP</a>, <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">DSP</a>) engineered to sequester calcium and magnesium hardness ions, preventing mineral scale buildup and pipe corrosion in thermal systems."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a>, <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">MSP</a>, <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">DSP</a>) engineered to sequester calcium and magnesium hardness ions, preventing mineral scale buildup and pipe corrosion in thermal systems.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    },
+                    {
+                        "label": "MSP Anhydrous",
+                        "url": "/mono-sodium-phosphate-anhydrous-sr"
+                    },
+                    {
+                        "label": "DSP Pure",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            },
+            {
+                "title": "3. Metal Finishing, Automotive & Heavy Manufacturing",
+                "description": "Supporting automotive assembly, steel fabrication, and aerospace surface treatment plants across the U.S. Midwest, Canada, and Mexico:",
+                "bullets": [
+                    "<strong>Alkaline Degreasing &amp; Conversion Coating:</strong> <a href=\"/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a> for heavy-duty industrial oil and grease removal, paired with <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for buffered iron phosphating rust-prevention baths."
+                ],
+                "chips": [
+                    {
+                        "label": "TSP Anhydrous",
+                        "url": "/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a> for heavy-duty industrial oil and grease removal, paired with <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for buffered iron phosphating rust-prevention baths.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/trisodium-phosphate-anhydrous"
+                    },
+                    {
+                        "label": "TSP Crystalline",
+                        "url": "/tri-sodium-phosphate-crystals"
+                    },
+                    {
+                        "label": "DSP Pure",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            },
+            {
+                "title": "4. Specialty Formulations, Ceramics & Industrial Cleaners",
+                "description": "Serving chemical compounders, ceramic tile manufacturers, and industrial detergent blenders:",
+                "bullets": [
+                    "<strong>Deflocculation &amp; Precision pH Buffering:</strong> Pure grade <a href=\"/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a> for accurate pH regulation, slip viscosity reduction in ceramics, and high-efficiency industrial cleaning formulations."
+                ],
+                "chips": [
+                    {
+                        "label": "DKP Pure",
+                        "url": "/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a> and <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a> for accurate pH regulation, slip viscosity reduction in ceramics, and high-efficiency industrial cleaning formulations.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/di-potassium-phosphate"
+                    },
+                    {
+                        "label": "SHMP Pure",
+                        "url": "/sodium-hexameta-phosphate"
+                    }
+                ]
+            }
+        ],
+        "portfolio_heading": "Export Product Portfolio for the North American Market",
+        "portfolio_subtitle": "High-specification inorganic phosphate compounds available for containerized maritime shipments to North America:",
+        "portfolio_col_grade": "Available Export Grades",
+        "portfolio_col_app": "Primary Application in North America",
+        "portfolio_rows": [
+            {
+                "name": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate",
+                "formula": "(NaPO<sub>3</sub>)<sub>6</sub>",
+                "grades": "Pure Technical / High P<sub>2</sub>O<sub>5</sub>",
+                "badge_color": "primary",
+                "application": "Oilfield Drilling Fluids, Water Treatment, Ceramics"
+            },
+            {
+                "name": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous",
+                "formula": "Na<sub>3</sub>PO<sub>4</sub>",
+                "grades": "Anhydrous Pure / Crystalline Pure",
+                "badge_color": "success",
+                "application": "Metal Surface Treatment, Heavy-Duty Degreasing"
+            },
+            {
+                "name": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr",
+                "formula": "NaH<sub>2</sub>PO<sub>4</sub>",
+                "grades": "Pure Grade / Technical / Anhydrous",
+                "badge_color": "info",
+                "application": "Boiler Water Conditioning, Industrial pH Buffers"
+            },
+            {
+                "name": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr",
+                "formula": "Na<sub>2</sub>HPO<sub>4</sub>",
+                "grades": "Pure Grade / Industrial Pure",
+                "badge_color": "warning",
+                "application": "Iron Phosphating Baths, Chemical Synthesis, Buffers"
+            },
+            {
+                "name": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate",
+                "formula": "K<sub>2</sub>HPO<sub>4</sub>",
+                "grades": "Pure Grade / Technical Buffer",
+                "badge_color": "danger",
+                "application": "Specialty Formulations, Fermentation, Liquid Buffers"
+            }
+        ],
+        "usps_heading": "Why North American Importers Partner with S R Chemicals",
+        "usps_subtitle": "End-to-end manufacturing integrity, moisture-barrier packaging engineered for long-haul maritime transit, and dependable port logistics:",
+        "usps": [
+            {
+                "title": "📦 1. Transoceanic Moisture-Proof Packaging",
+                "description": "Long-haul maritime transit across varying temperature and humidity zones requires heavy-duty barrier protection to prevent hygroscopic caking and powder degradation:",
+                "bullets": [
+                    "Outer heavy-duty 25 kg / 50 kg (or custom 50 lb) high-tensile HDPE woven bags.",
+                    "Internal <strong>80–100 micron hermetically sealed LDPE liners</strong> to block ambient moisture.",
+                    "Customized 1000 kg (2200 lb) Jumbo / FIBC super sacks available for automated silo and hopper unloading."
+                ]
+            },
+            {
+                "title": "🚢 2. Containerized Shipping Logistics to Major North American Ports",
+                "description": "Reliable maritime connectivity from Western India to major North American gateways:",
+                "bullets": [
+                    "<strong>Strategic Port Proximity:</strong> Located near Western India’s premier deep-water container terminals (<strong>Nhava Sheva / JNPT and Mundra Port</strong>), ensuring frequent sailings to <strong>Port of Houston</strong>, <strong>Port of Savannah</strong>, <strong>Port of New York/New Jersey</strong>, <strong>Ports of Los Angeles &amp; Long Beach</strong>, <strong>Port of Vancouver</strong>, and <strong>Ports of Manzanillo &amp; Veracruz</strong>.",
+                    "<strong>Complete Customs &amp; Regulatory Documentation:</strong> Every shipment includes a batch-specific Certificate of Analysis (COA), GHS-compliant Safety Data Sheet (SDS), Certificate of Origin, Bill of Lading, and Detailed Packing List for smooth customs clearance."
+                ]
+            },
+            {
+                "title": "🔬 3. ISO-Benchmarked Quality & Assay Traceability",
+                "description": "Comprehensive analytical testing at our GIDC Panoli quality control laboratory:",
+                "bullets": [
+                    "Verified active assays (P<sub>2</sub>O<sub>5</sub>) and accurate 1% solution pH on every exported lot.",
+                    "Ultra-low water insolubles (&lt; 0.05%) and strict trace heavy metal limits (Pb, As, F).",
+                    "Batch-level testing and certified COA accompany every shipment."
+                ]
+            }
+        ],
+        "cta_heading": "Request an Export Quote for North America",
+        "cta_description": "Strengthen your chemical supply chain with an established Indian phosphate manufacturer. Contact our international export desk today for technical specification sheets, free sample evaluations, and competitive CIF / FOB container quotations.",
+        "cta_phone": "+91 9913645555",
+        "cta_phone_url": "https://wa.me/919913645555",
+        "cta_email": "info@srchems.com",
+        "cta_address": "Plot No. 1917 & C-1/1918, G.I.D.C., Panoli, Dist.: Bharuch, Panoli - 394116, Gujarat, India",
+        "cta_hours": "Tuesday – Sunday: 8:00 am – 7:00 pm",
+        "cta_button_label": "Send Export Inquiry",
+        "cta_button_url": "/contact-us",
+        "tags": [
+            {
+                "label": "SHMP North America",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "DKP Exporter",
+                "url": "/di-potassium-phosphate"
+            },
+            {
+                "label": "TSP Supplier USA",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "MSP Pure Grade",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "All Products",
+                "url": "/our-products"
+            },
+            {
+                "label": "About S R Chemicals",
+                "url": "/about"
+            }
+        ],
+        "sidebar_desk_title": "North America Export Desk",
+        "sidebar_phone": "+91 9913645555",
+        "sidebar_email": "info@srchems.com",
+        "sidebar_location": "Panoli GIDC, Bharuch, Gujarat, India",
+        "sidebar_hubs_title": "Major North American Hubs Served",
+        "sidebar_hubs": [
+            {
+                "icon": "bi-water",
+                "title": "Port of Houston",
+                "description": "Premier U.S. Gulf Coast gateway serving Texas &amp; Louisiana petrochemical and energy hubs."
+            },
+            {
+                "icon": "bi-water",
+                "title": "LA / Long Beach & Savannah",
+                "description": "Major West and East Coast container ports serving U.S. manufacturing &amp; distribution."
+            },
+            {
+                "icon": "bi-buildings",
+                "title": "Vancouver, Manzanillo & Veracruz",
+                "description": "Strategic deep-sea corridors serving Canadian and Mexican industrial processing plants."
+            }
+        ],
+        "sidebar_products": [
+            {
+                "label": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate"
+            }
+        ],
+        "sidebar_about_text": "Premier Indian manufacturer & bulk exporter of high-purity inorganic phosphate salts. Operating from GIDC Panoli, Gujarat, delivering factory-direct chemical quality to North America.",
+        "related_subheading": "International Trade Portfolio",
+        "related_heading": "Explore Phosphate Compounds for Export",
+        "related_subtitle": "Browse SR Chems inorganic salts available for bulk international orders.",
+        "meta_title": "Chemical Supplier & Exporter to North America | S R Chemicals",
+        "meta_description": "Leading Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to North America. Serving oil & gas, water treatment, & manufacturing across the USA, Canada, and Mexico.",
+        "meta_keywords": "chemical supplier north america, inorganic phosphate exporter, SHMP supplier USA canada mexico, TSP MSP DSP DKP exporter, S R Chemicals, GIDC Panoli",
+        "canonical_url": "https://srchems.com/chemical-exporter-supplier-north-america",
+        "og_title": "Chemical Supplier & Exporter to North America | S R Chemicals",
+        "og_description": "Leading Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to North America. Serving oil & gas, water treatment, & manufacturing across the USA, Canada, and Mexico.",
+        "og_url": "https://srchems.com/chemical-exporter-supplier-north-america",
+        "og_image": "assets/images/blog/north-america-phosphate-export.jpg",
+        "schema_markup": "<script type=\"application/ld+json\">\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://srchems.com/chemical-exporter-supplier-north-america#webpage\",\n      \"url\": \"https://srchems.com/chemical-exporter-supplier-north-america\",\n      \"name\": \"Chemical Supplier & Exporter to North America | S R Chemicals\",\n      \"description\": \"Leading Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to North America. Serving USA, Canada, and Mexico industrial zones.\",\n      \"breadcrumb\": {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Home\",\n            \"item\": \"https://srchems.com/\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Locations\",\n            \"item\": \"https://srchems.com/#locations\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"name\": \"North America Export Services\",\n            \"item\": \"https://srchems.com/chemical-exporter-supplier-north-america\"\n          }\n        ]\n      }\n    }\n    </script>"
+    },
+    {
+        "name": "South America",
+        "slug": "chemical-exporter-supplier-south-america",
+        "badge_text": "South American Trade Corridor",
+        "badge_icon": "bi-globe-americas",
+        "title": "Bulk Chemical Export & Supply to South America",
+        "description": "Exporting industrial-grade phosphate compounds for mining ore flotation, water treatment, and specialty manufacturing across Brazil, Chile, Peru, Colombia, and Argentina with full customs clearance documentation and long-haul maritime packaging.",
+        "hubs": [
+            "Port of Santos",
+            "San Antonio & Callao",
+            "Cartagena & Buenos Aires"
+        ],
+        "button_label": "Explore South America Export Services",
+        "page_url": "/chemical-exporter-supplier-south-america",
+        "image": "assets/images/blog/south-america-phosphate-export.jpg",
+        "sort_order": 4,
+        "is_active": true,
+        "hero_badge": "South American Trade Corridor",
+        "hero_title": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to South America",
+        "hero_subtitle": "Supplying pure grade and technical grade inorganic phosphate salts directly from Panoli GIDC, Gujarat to Brazil, Chile, Peru, Colombia, and Argentina.",
+        "hero_bg_image": "assets/images/blog/south-america-phosphate-export.jpg",
+        "hero_card_label": "Direct Maritime Lines",
+        "hero_card_title": "Nhava Sheva & Mundra",
+        "hero_card_subtitle": "Santos • Callao • San Antonio",
+        "breadcrumb_label": "South America Export Services",
+        "show_locations_breadcrumb": true,
+        "banner_image": "assets/images/blog/south-america-phosphate-export.jpg",
+        "banner_alt": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to South America - S R Chemicals",
+        "meta_factory": "Factory: Panoli GIDC, Gujarat (India)",
+        "meta_sailings": "Direct Maritime Lines: Nhava Sheva & Mundra",
+        "meta_corridor": "Global Export Corridor",
+        "intro_heading": "Trusted Inorganic Phosphate Manufacturer & Bulk Exporter to South America",
+        "intro_paragraphs": [
+            "Welcome to <strong>S R Chemicals</strong>, a premier Indian chemical manufacturer and global exporter specializing in high-purity <strong>Inorganic Phosphate Salts</strong>. Operating from <strong>GIDC Panoli, Gujarat</strong>—the heart of India's chemical manufacturing belt—we supply pure grade and technical pure grade sodium, potassium, and ammonium phosphate compounds to industrial buyers, chemical blenders, and distributors across <strong>South America</strong>.",
+            "Whether your operations are centered in Brazil's industrial corridor (<strong>São Paulo, Santos, Rio de Janeiro</strong>), the mining hubs of <strong>Chile (Santiago, Antofagasta)</strong> and <strong>Peru (Lima, Arequipa)</strong>, or manufacturing zones in <strong>Colombia</strong> and <strong>Argentina</strong>, we deliver factory-direct pricing, consistent assay purity, and reliable deep-sea container logistics."
+        ],
+        "port_badges": [
+            {
+                "label": "Port of Santos (Brazil)",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "San Antonio & Valparaíso",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Port of Callao (Peru)",
+                "icon": "bi-water",
+                "style": "primary"
+            },
+            {
+                "label": "Cartagena & Buenos Aires",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            },
+            {
+                "label": "South America",
+                "icon": "bi-geo-alt-fill",
+                "style": "dark"
+            }
+        ],
+        "industries_heading": "Strategic Industries We Serve in South America",
+        "industries_subtitle": "South America’s resource-driven and industrial economies demand high-specification raw materials engineered for heavy-duty performance. Our export portfolio supports core South American industries:",
+        "industries": [
+            {
+                "title": "1. Mining, Ore Flotation & Mineral Processing",
+                "description": "Chile, Peru, and Brazil lead global copper, lithium, and iron ore extraction. Precision mineral separation relies heavily on effective dispersing agents:",
+                "bullets": [
+                    "<strong>Slurry Viscosity &amp; Gangue Dispersion:</strong> High-purity <a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP 68% Pure)</a> acts as an essential dispersant and depressant in froth flotation circuits, preventing clay and silicate slimes from coating valuable mineral surfaces."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP 68% Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">Sodium Hexametaphosphate (SHMP 68% Pure)</a> acts as an essential dispersant and depressant in froth flotation circuits, preventing clay and silicate slimes from coating valuable mineral surfaces.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    },
+                    {
+                        "label": "TSPP Pure",
+                        "url": "/tetra-sodium-pyro-phosphate"
+                    }
+                ]
+            },
+            {
+                "title": "2. Industrial Water Treatment & Power Generation",
+                "description": "Supporting wastewater conditioning and high-pressure boiler maintenance across South American industrial parks:",
+                "bullets": [
+                    "<strong>Scale &amp; Corrosion Inhibition:</strong> Pure grade inorganic polyphosphates (<a href=\"/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a>, <a href=\"/tetra-sodium-pyro-phosphate\" class=\"text-primary fw-semibold\">TSPP</a>) engineered to sequester dissolved calcium and magnesium ions, preventing scale buildup and oxygen pitting in thermal systems."
+                ],
+                "chips": [
+                    {
+                        "label": "SHMP Pure",
+                        "url": "/sodium-hexameta-phosphate\" class=\"text-primary fw-semibold\">SHMP</a>, <a href=\"/tetra-sodium-pyro-phosphate\" class=\"text-primary fw-semibold\">TSPP</a>) engineered to sequester dissolved calcium and magnesium ions, preventing scale buildup and oxygen pitting in thermal systems.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/sodium-hexameta-phosphate"
+                    },
+                    {
+                        "label": "TSPP Industrial",
+                        "url": "/tetra-sodium-pyro-phosphate"
+                    }
+                ]
+            },
+            {
+                "title": "3. Specialty Formulations, Buffers & Agrochemical Blends",
+                "description": "Serving South America's vast chemical compounding and specialty nutrient manufacturing sectors:",
+                "bullets": [
+                    "<strong>Precision pH Buffering:</strong> Pure grade <a href=\"/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a>, <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a>, and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for exact pH regulation, high-solubility liquid formulations, and industrial fermentation."
+                ],
+                "chips": [
+                    {
+                        "label": "DKP Pure",
+                        "url": "/di-potassium-phosphate\" class=\"text-primary fw-semibold\">Dipotassium Phosphate (DKP)</a>, <a href=\"/mono-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Monosodium Phosphate (MSP)</a>, and <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for exact pH regulation, high-solubility liquid formulations, and industrial fermentation.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/di-potassium-phosphate"
+                    },
+                    {
+                        "label": "MSP Pure",
+                        "url": "/mono-sodium-phosphate-anhydrous-sr"
+                    },
+                    {
+                        "label": "DSP Pure",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            },
+            {
+                "title": "4. Metal Surface Treatment & Heavy Manufacturing",
+                "description": "Supporting automotive assembly, steel fabrication, and industrial equipment manufacturing across Brazil and Argentina:",
+                "bullets": [
+                    "<strong>Alkaline Degreasing &amp; Conversion Coating:</strong> <a href=\"/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a> for heavy-duty oil and grease removal, paired with <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for iron phosphating rust-prevention baths."
+                ],
+                "chips": [
+                    {
+                        "label": "TSP Anhydrous",
+                        "url": "/trisodium-phosphate-anhydrous\" class=\"text-primary fw-semibold\">Trisodium Phosphate (TSP Anhydrous &amp; Crystalline)</a> for heavy-duty oil and grease removal, paired with <a href=\"/di-sodium-phosphate-anhydrous-sr\" class=\"text-primary fw-semibold\">Disodium Phosphate (DSP)</a> for iron phosphating rust-prevention baths.</li>\n                                </ul>\n                                <div class=\"d-flex flex-wrap align-items-center gap-2 pt-2 border-top mt-auto\">\n                                    <span class=\"small fw-bold text-dark\">Featured:</span>\n                                    <a href=\"/trisodium-phosphate-anhydrous"
+                    },
+                    {
+                        "label": "TSP Crystalline",
+                        "url": "/tri-sodium-phosphate-crystals"
+                    },
+                    {
+                        "label": "DSP Pure",
+                        "url": "/di-sodium-phosphate-anhydrous-sr"
+                    }
+                ]
+            }
+        ],
+        "portfolio_heading": "Export Product Portfolio for the South American Market",
+        "portfolio_subtitle": "High-specification inorganic phosphate compounds available for containerized maritime shipments to South America:",
+        "portfolio_col_grade": "Available Export Grades",
+        "portfolio_col_app": "Primary Application in South America",
+        "portfolio_rows": [
+            {
+                "name": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate",
+                "formula": "(NaPO<sub>3</sub>)<sub>6</sub>",
+                "grades": "Pure Technical / High P<sub>2</sub>O<sub>5</sub>",
+                "badge_color": "primary",
+                "application": "Mining Ore Flotation, Water Treatment, Ceramics"
+            },
+            {
+                "name": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous",
+                "formula": "Na<sub>3</sub>PO<sub>4</sub>",
+                "grades": "Anhydrous Pure / Crystalline Pure",
+                "badge_color": "success",
+                "application": "Heavy-Duty Metal Degreasing, Industrial Cleaners"
+            },
+            {
+                "name": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr",
+                "formula": "NaH<sub>2</sub>PO<sub>4</sub>",
+                "grades": "Pure Grade / Technical / Anhydrous",
+                "badge_color": "info",
+                "application": "Industrial Buffers, Boiler Water Conditioning, Synthesis"
+            },
+            {
+                "name": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr",
+                "formula": "Na<sub>2</sub>HPO<sub>4</sub>",
+                "grades": "Pure Grade / Industrial Pure",
+                "badge_color": "warning",
+                "application": "Metal Phosphating, Chemical Buffering, Emulsifiers"
+            },
+            {
+                "name": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate",
+                "formula": "K<sub>2</sub>HPO<sub>4</sub>",
+                "grades": "Pure Grade / Technical Buffer",
+                "badge_color": "danger",
+                "application": "Specialty Formulations, Fermentation, High-Purity Buffers"
+            }
+        ],
+        "usps_heading": "Why South American Importers Partner with S R Chemicals",
+        "usps_subtitle": "End-to-end manufacturing integrity, moisture-barrier packaging engineered for long-haul ocean transit, and dependable port logistics:",
+        "usps": [
+            {
+                "title": "📦 1. Long-Haul Ocean-Freight Moisture-Proof Packaging",
+                "description": "Transoceanic voyages across varying climate zones require superior barrier protection to prevent hygroscopic caking and powder degradation:",
+                "bullets": [
+                    "Outer heavy-duty 25 kg / 50 kg HDPE woven sacks engineered for high tensile strength.",
+                    "Internal <strong>80–100 micron hermetically sealed LDPE liners</strong> to block ambient humidity.",
+                    "Customized 1000 kg Jumbo / FIBC bag options available for automated bulk unloading."
+                ]
+            },
+            {
+                "title": "🚢 2. Containerized Maritime Logistics to Major South American Ports",
+                "description": "Reliable maritime connectivity from Western India to major South American gateways:",
+                "bullets": [
+                    "<strong>Strategic Port Proximity:</strong> Located near Western India’s premier deep-water container terminals (<strong>Nhava Sheva / JNPT and Mundra Port</strong>), ensuring regular sailings to <strong>Port of Santos (Brazil)</strong>, <strong>Port of San Antonio &amp; Valparaíso (Chile)</strong>, <strong>Port of Callao (Peru)</strong>, <strong>Port of Cartagena (Colombia)</strong>, and <strong>Port of Buenos Aires (Argentina)</strong>.",
+                    "<strong>Complete Customs Clearance Documentation:</strong> Every shipment includes a batch-specific Certificate of Analysis (COA), GHS-compliant Safety Data Sheet (SDS/MSDS), Certificate of Origin, Bill of Lading, and Detailed Packing List."
+                ]
+            },
+            {
+                "title": "🔬 3. ISO-Benchmarked Quality & Assay Traceability",
+                "description": "Stringent analytical testing at our GIDC Panoli quality control lab:",
+                "bullets": [
+                    "Every exported lot undergoes stringent analytical testing in our Panoli quality control lab.",
+                    "We guarantee verified active assays (P<sub>2</sub>O<sub>5</sub>), ultra-low water insolubles (&lt; 0.05%), and strict trace heavy metal limits (Pb, As, F) to satisfy international compliance benchmarks.",
+                    "Batch-level testing and certified COA accompany every shipment."
+                ]
+            }
+        ],
+        "cta_heading": "Request an Export Quote for South America",
+        "cta_description": "Strengthen your chemical supply chain with an established Indian phosphate manufacturer. Contact our international export desk today for technical data sheets, free sample evaluations, and competitive CIF / FOB container quotations.",
+        "cta_phone": "+91 9913645555",
+        "cta_phone_url": "https://wa.me/919913645555",
+        "cta_email": "info@srchems.com",
+        "cta_address": "Plot No. 1917 & C-1/1918, G.I.D.C., Panoli, Dist.: Bharuch, Panoli - 394116, Gujarat, India",
+        "cta_hours": "Tuesday – Sunday: 8:00 am – 7:00 pm",
+        "cta_button_label": "Send Export Inquiry",
+        "cta_button_url": "/contact-us",
+        "tags": [
+            {
+                "label": "SHMP South America",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "DKP Exporter",
+                "url": "/di-potassium-phosphate"
+            },
+            {
+                "label": "TSP Supplier Brazil",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "MSP Pure Grade",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "All Products",
+                "url": "/our-products"
+            },
+            {
+                "label": "About S R Chemicals",
+                "url": "/about"
+            }
+        ],
+        "sidebar_desk_title": "South America Export Desk",
+        "sidebar_phone": "+91 9913645555",
+        "sidebar_email": "info@srchems.com",
+        "sidebar_location": "Panoli GIDC, Bharuch, Gujarat, India",
+        "sidebar_hubs_title": "Major South American Hubs Served",
+        "sidebar_hubs": [
+            {
+                "icon": "bi-water",
+                "title": "Port of Santos (Brazil)",
+                "description": "South America's busiest container port serving S&atilde;o Paulo &amp; Brazilian manufacturing corridors."
+            },
+            {
+                "icon": "bi-water",
+                "title": "San Antonio & Callao",
+                "description": "Pacific deep-sea gateways serving Chilean and Peruvian mining &amp; mineral processing hubs."
+            },
+            {
+                "icon": "bi-buildings",
+                "title": "Cartagena & Buenos Aires",
+                "description": "Key Atlantic and Caribbean ports serving Colombia and Argentina industrial buyers."
+            }
+        ],
+        "sidebar_products": [
+            {
+                "label": "Sodium Hexametaphosphate (SHMP)",
+                "url": "/sodium-hexameta-phosphate"
+            },
+            {
+                "label": "Trisodium Phosphate (TSP)",
+                "url": "/trisodium-phosphate-anhydrous"
+            },
+            {
+                "label": "Monosodium Phosphate (MSP)",
+                "url": "/mono-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Disodium Phosphate (DSP)",
+                "url": "/di-sodium-phosphate-anhydrous-sr"
+            },
+            {
+                "label": "Dipotassium Phosphate (DKP)",
+                "url": "/di-potassium-phosphate"
+            }
+        ],
+        "sidebar_about_text": "Premier Indian manufacturer & bulk exporter of high-purity inorganic phosphate salts. Operating from GIDC Panoli, Gujarat, delivering factory-direct chemical quality to South America.",
+        "related_subheading": "International Trade Portfolio",
+        "related_heading": "Explore Phosphate Compounds for Export",
+        "related_subtitle": "Browse SR Chems inorganic salts available for bulk international orders.",
+        "meta_title": "Chemical Supplier & Exporter to South America | S R Chemicals",
+        "meta_description": "Premier Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to South America. Serving mining, water treatment, & industrial manufacturing in Brazil, Chile, Peru, & Colombia.",
+        "meta_keywords": "chemical supplier south america, inorganic phosphate exporter, SHMP supplier brazil chile peru colombia argentina, TSP MSP DSP DKP exporter, S R Chemicals, GIDC Panoli",
+        "canonical_url": "https://srchems.com/chemical-exporter-supplier-south-america",
+        "og_title": "Chemical Supplier & Exporter to South America | S R Chemicals",
+        "og_description": "Premier Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to South America. Serving mining, water treatment, & industrial manufacturing in Brazil, Chile, Peru, & Colombia.",
+        "og_url": "https://srchems.com/chemical-exporter-supplier-south-america",
+        "og_image": "assets/images/blog/south-america-phosphate-export.jpg",
+        "schema_markup": "<script type=\"application/ld+json\">\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://srchems.com/chemical-exporter-supplier-south-america#webpage\",\n      \"url\": \"https://srchems.com/chemical-exporter-supplier-south-america\",\n      \"name\": \"Chemical Supplier & Exporter to South America | S R Chemicals\",\n      \"description\": \"Premier Indian manufacturer & bulk exporter of pure grade inorganic phosphate salts to South America. Serving Brazil, Chile, Peru, Colombia, and Argentina.\",\n      \"breadcrumb\": {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Home\",\n            \"item\": \"https://srchems.com/\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Locations\",\n            \"item\": \"https://srchems.com/#locations\"\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"name\": \"South America Export Services\",\n            \"item\": \"https://srchems.com/chemical-exporter-supplier-south-america\"\n          }\n        ]\n      }\n    }\n    </script>"
+    }
+]

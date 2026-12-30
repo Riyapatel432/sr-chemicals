@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MailController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\ProductFrontendController;
+use App\Http\Controllers\LocationFrontendController;
 
 /*
 |--------------------------------------------------------------------------
@@ -22,14 +23,21 @@ Route::controller(App\Http\Controllers\UserController::class)->group(function() 
     Route::get('/our-products', 'our_products')->name('our_products');
     Route::get('/blog', 'blog')->name('blog');
 
-    Route::get('/chemical-exporter-supplier-vietnam', 'chemical_exporter_supplier_vietnam')->name('chemical_exporter_supplier_vietnam');
-    Route::get('/srchems-chemical-exporter-supplier-thailand', 'chemical_exporter_supplier_thailand')->name('chemical_exporter_supplier_thailand');
     Route::redirect('/pure-grade-chemical-exporter-supplier-thailand', '/srchems-chemical-exporter-supplier-thailand', 301);
     Route::redirect('/chemical-exporter-supplier-thailand', '/srchems-chemical-exporter-supplier-thailand', 301);
     Route::get('/contact-us', 'contact_us')->name('contact_us');
     Route::get('/thank-you', 'thank_you')->name('thank_you');
     Route::get('/sitemap', 'sitemap')->name('sitemap');
 });
+
+// =========================================================================
+// Dynamic Export Location Routes (Database-driven via LocationFrontendController)
+// Exact route names & URLs preserved for zero SEO impact
+// =========================================================================
+Route::get('/chemical-exporter-supplier-vietnam', [LocationFrontendController::class, 'show'])->defaults('slug', 'chemical-exporter-supplier-vietnam')->name('chemical_exporter_supplier_vietnam');
+Route::get('/srchems-chemical-exporter-supplier-thailand', [LocationFrontendController::class, 'show'])->defaults('slug', 'srchems-chemical-exporter-supplier-thailand')->name('chemical_exporter_supplier_thailand');
+Route::get('/chemical-exporter-supplier-north-america', [LocationFrontendController::class, 'show'])->defaults('slug', 'chemical-exporter-supplier-north-america')->name('chemical_exporter_supplier_north_america');
+Route::get('/chemical-exporter-supplier-south-america', [LocationFrontendController::class, 'show'])->defaults('slug', 'chemical-exporter-supplier-south-america')->name('chemical_exporter_supplier_south_america');
 
 // =========================================================================
 // Dynamic Product & Category Routes (Database-driven via ProductFrontendController)
@@ -53,6 +61,7 @@ Route::get('/tetra-potassium-pyro-phosphate', [ProductFrontendController::class,
 Route::get('/di-potassium-phosphate', [ProductFrontendController::class, 'show'])->defaults('slug', 'di-potassium-phosphate')->name('di_potassium_phosphate');
 Route::get('/mono-potassium-phosphate', [ProductFrontendController::class, 'show'])->defaults('slug', 'mono-potassium-phosphate')->name('mono_potassium_phosphate');
 Route::get('/tri-potassium-phosphate-anhydrous', [ProductFrontendController::class, 'show'])->defaults('slug', 'tri-potassium-phosphate-anhydrous')->name('tri_potassium_phosphate_anhydrous');
+Route::redirect('/tri-potassium-phosphate', '/tri-potassium-phosphate-anhydrous', 301);
 
 Route::get('/ammonium-phosphate', [ProductFrontendController::class, 'show'])->defaults('slug', 'ammonium-phosphate')->name('ammonium_phosphate');
 Route::get('/monoammonium-phosphate', [ProductFrontendController::class, 'show'])->defaults('slug', 'monoammonium-phosphate')->name('monoammonium_phosphate');
@@ -86,6 +95,8 @@ Route::get('/blog/srchems-phosphates-water-treatment-metal-cleaning-thailand', [
 Route::redirect('/blog/pure-grade-phosphates-water-treatment-metal-cleaning-thailand', '/blog/srchems-phosphates-water-treatment-metal-cleaning-thailand', 301);
 Route::get('/blog/bulk-srchems-phosphates-sourcing-guide-india-thailand', [BlogController::class, 'show'])->defaults('slug', 'bulk-srchems-phosphates-sourcing-guide-india-thailand')->name('blog_bulk_srchems_phosphates_sourcing_thailand');
 Route::redirect('/blog/bulk-pure-grade-phosphates-sourcing-guide-india-thailand', '/blog/bulk-srchems-phosphates-sourcing-guide-india-thailand', 301);
+Route::get('/blog/chemical-exporter-supplier-north-america', [BlogController::class, 'show'])->defaults('slug', 'chemical-exporter-supplier-north-america')->name('blog_trusted_inorganic_phosphate_manufacturer_exporter');
+Route::get('/blog/trusted-inorganic-phosphate-manufacturer-exporter-south-america', [BlogController::class, 'show'])->defaults('slug', 'trusted-inorganic-phosphate-manufacturer-exporter-south-america')->name('blog_trusted_inorganic_phosphate_manufacturer_exporter_south_america');
 
 // Dynamic blog post & product routes for database-managed items
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.show');
@@ -129,6 +140,15 @@ Route::prefix('admin')->group(function () {
         Route::put('/popups/{popup}', [App\Http\Controllers\Admin\PopupController::class, 'update'])->name('admin.popups.update');
         Route::delete('/popups/{popup}', [App\Http\Controllers\Admin\PopupController::class, 'destroy'])->name('admin.popups.destroy');
         Route::post('/popups/{popup}/toggle-status', [App\Http\Controllers\Admin\PopupController::class, 'toggleStatus'])->name('admin.popups.toggle-status');
+
+        // About Us Export Locations
+        Route::get('/locations', [App\Http\Controllers\Admin\LocationController::class, 'index'])->name('admin.locations.index');
+        Route::get('/locations/create', [App\Http\Controllers\Admin\LocationController::class, 'create'])->name('admin.locations.create');
+        Route::post('/locations', [App\Http\Controllers\Admin\LocationController::class, 'store'])->name('admin.locations.store');
+        Route::get('/locations/{location}/edit', [App\Http\Controllers\Admin\LocationController::class, 'edit'])->name('admin.locations.edit');
+        Route::put('/locations/{location}', [App\Http\Controllers\Admin\LocationController::class, 'update'])->name('admin.locations.update');
+        Route::delete('/locations/{location}', [App\Http\Controllers\Admin\LocationController::class, 'destroy'])->name('admin.locations.destroy');
+        Route::post('/locations/{location}/toggle-status', [App\Http\Controllers\Admin\LocationController::class, 'toggleStatus'])->name('admin.locations.toggle-status');
     });
 });
 
@@ -148,6 +168,9 @@ Route::get('/{any}', function ($any) {
     }
     if ($product = \App\Models\Product::where('slug', $any)->first()) {
         return app(ProductFrontendController::class)->show($any);
+    }
+    if ($location = \App\Models\Location::where('slug', $any)->first()) {
+        return app(LocationFrontendController::class)->show($any);
     }
     abort(404);
 })->where('any', '.*');

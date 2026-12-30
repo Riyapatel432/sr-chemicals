@@ -316,6 +316,10 @@
             </a>
 
             <div class="admin-nav-header">Website Settings</div>
+            <a href="{{ route('admin.locations.index') }}" class="admin-nav-link {{ request()->routeIs('admin.locations.*') ? 'active' : '' }}">
+                <i class="bi bi-globe-americas"></i>
+                <span>Export Locations</span>
+            </a>
             <a href="{{ route('admin.popups.index') }}" class="admin-nav-link {{ request()->routeIs('admin.popups.*') ? 'active' : '' }}">
                 <i class="bi bi-window-stack"></i>
                 <span>Opening Popup</span>
